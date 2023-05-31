@@ -5,12 +5,9 @@
 * Eventually it will be available on iOS, Android, VR, and AR devices
 
 ### General References
+* [Eric Sanderson's 2009 TED talk on the Manahatta Project](https://www.ted.com/talks/eric_sanderson_new_york_before_the_city)
 * [New Amsterdam - Wikipedia](https://en.wikipedia.org/wiki/New_Amsterdam)
 * [Geography of New York City](https://en.wikipedia.org/wiki/Geography_of_New_York_City)
 * [1811 Grid Plan - shows before and after terrain](https://thegreatestgrid.mcny.org/greatest-grid/before-the-grid)
 * [Wikipedia Trees of NYC](https://en.wikipedia.org/wiki/Trees_of_New_York_City)
-* [name](url)
-* [name](url)
-* [name](url)
-* [name](url)
 
