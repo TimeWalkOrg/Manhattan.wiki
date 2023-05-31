@@ -8,4 +8,10 @@
 * [New Amsterdam - Wikipedia](https://en.wikipedia.org/wiki/New_Amsterdam)
 * [Geography of New York City](https://en.wikipedia.org/wiki/Geography_of_New_York_City)
 * [1811 Grid Plan - shows before and after terrain](https://thegreatestgrid.mcny.org/greatest-grid/before-the-grid)
+* [1865 Topo Map with waterways](https://www.loc.gov/item/2006629795)
+* [name](https://nych2o.org/%E2%80%8Bearly-maps-of-manhattan-the-evolution-of-the-collect-pond/)
+* [name](url)
+* [name](url)
+* [name](url)
+* [name](url)
 
