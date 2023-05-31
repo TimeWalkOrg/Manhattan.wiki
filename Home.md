@@ -7,3 +7,5 @@
 ### General References
 * [New Amsterdam - Wikipedia](https://en.wikipedia.org/wiki/New_Amsterdam)
 * [Geography of New York City](https://en.wikipedia.org/wiki/Geography_of_New_York_City)
+* [1811 Grid Plan - shows before and after terrain](https://thegreatestgrid.mcny.org/greatest-grid/before-the-grid)
+
