@@ -11,3 +11,12 @@
 * [1811 Grid Plan - shows before and after terrain](https://thegreatestgrid.mcny.org/greatest-grid/before-the-grid)
 * [Wikipedia Trees of NYC](https://en.wikipedia.org/wiki/Trees_of_New_York_City)
 * [New York City Evolution Animation](https://vimeo.com/297249350)
+
+1609:
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/9520bec1-1949-4670-8e5d-cc275d98bf05)
+
+1660:
+tbd
+
+2023:
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/3f94009c-5750-41f9-ba0f-f63ce0fe1cfa)
