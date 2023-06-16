@@ -1,6 +1,5 @@
 ### Overview
-* We are building an historically-accurate recreation of New York City, starting with Manhattan
-* ...as of 1609, 1660, 1776, 2023, and other periods
+* We are building an historically-accurate recreation of New York City, starting with Manhattan ...as of 1609, 1660, 1776, 2023, and other periods
 * The project is built in Unreal Engine 5.2+ and will run on Windows and Mac desktop computers
 * Eventually it will be available on iOS, Android, VR, and AR devices
 
