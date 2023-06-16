@@ -13,10 +13,12 @@
 * [New York City Evolution Animation](https://vimeo.com/297249350)
 
 1609:
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/9520bec1-1949-4670-8e5d-cc275d98bf05)
+<img width="1554" alt="1609 Manhattan Annotated" src="https://github.com/TimeWalkOrg/Manhattan/assets/694013/eb62a202-d149-40c8-aa3a-a4c73ac403dc">
+
 
 1660:
-tbd
+![1660 - Castello Plan Stokes-Adams (3267x2401)](https://github.com/TimeWalkOrg/Manhattan/assets/694013/a2fba0b1-02af-46f8-974c-5bfc7c75efd8)
+
 
 2023:
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/3f94009c-5750-41f9-ba0f-f63ce0fe1cfa)
