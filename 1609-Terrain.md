@@ -8,6 +8,7 @@ Useful References
 * [Early Maps of Manhattan & the Evolution of the Collect Pond](https://nych2o.org/%E2%80%8Bearly-maps-of-manhattan-the-evolution-of-the-collect-pond/)
 * [National Geographic video: What Henry Hudson Saw in 1609](https://www.youtube.com/watch?v=aRVSPT7A8yM)
 * [Dutch New York video excerpt](https://ny.pbslearningmedia.org/resource/nys09.soc.k-6.statloc.lenape/mannahatta-1609/)
+* [Details of Henry Hudson's first visit to Manhattan (third voyage)](http://www.ianchadwick.com/hudson/hudson_03.htm)
 
 
 
