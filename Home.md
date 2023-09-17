@@ -12,7 +12,7 @@
 * Ideally, historically-knowledgeable volunteers can provide these edits.  Where funds are required to hire 3D artists and animators, we will raise funds through a 501c3 non-profit (as [Wikipedia does now](https://donate.wikipedia.org/wiki/FAQ#:~:text=Unlike%20other%20top%20websites%2C%20Wikipedia,donation%20being%20about%20%2415%20USD.)).
 
 Our first three time periods we will build are:
-1. 1609 Manahatta ("Lenapehoking") as it was when Henry Hudson first sailed up the Hudson River
+1. 1609 Manahatta ("[Lenapehoking](https://github.com/TimeWalkOrg/Manhattan/wiki/1609-Lenapehoking)") as it was when Henry Hudson first sailed up the Hudson River
 2. 1660 New Amsterdam: Dutch colonists had built ~350 houses, taverns, as well as a fort and windmill on the tip of Manhattan.  [Population ~2,500](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing).
 3. 1776 New York: The British took over in 1664 and grew the city northward past the Wall.  [Population ~22,000](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing).  Note that 2026 will be the 250th anniversary of the American Revolution.  Goal is to complete our 1776 version well before then!
 
