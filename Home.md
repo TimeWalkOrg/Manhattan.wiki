@@ -11,6 +11,11 @@
 * Like Wikipedia, TimeWalk will be an open-source, ever-evolving document.  Qualified users will be able to leave edit notes on objects (e.g. "this house actually had 3 stories and yellow stucco exterior: source = xxx").  Qualified 3D artists can then be employed to make those edits.
 * Ideally, historically-knowledgeable volunteers can provide these edits.  Where funds are required to hire 3D artists and animators, we will raise funds through a 501c3 non-profit (as [Wikipedia does now](https://donate.wikipedia.org/wiki/FAQ#:~:text=Unlike%20other%20top%20websites%2C%20Wikipedia,donation%20being%20about%20%2415%20USD.)).
 
+Our first three time periods we will build are:
+1. 1609 Manahatta ("Lenapehoking") as it was when Henry Hudson first sailed up the Hudson River
+2. 1660 New Amsterdam: Dutch colonists had built ~350 houses, taverns, as well as a fort and windmill on the tip of Manhattan.  [Population ~2,500](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing).
+3. 1776 New York: The British took over in 1664 and grew the city northward past the Wall.  [Population ~22,000](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing).  Note that 2026 will be the 250th anniversary of the American Revolution.  Goal is to complete our 1776 version well before then!
+
 ### General References
 * [The Iconography of New York City](https://archive.org/details/iconographyofman01stok/page/n13/mode/2up?view=theater)
 * [Eric Sanderson's 2009 TED talk on the Manahatta Project](https://www.ted.com/talks/eric_sanderson_new_york_before_the_city)
@@ -19,6 +24,7 @@
 * [1811 Grid Plan - shows before and after terrain](https://thegreatestgrid.mcny.org/greatest-grid/before-the-grid)
 * [Wikipedia Trees of NYC](https://en.wikipedia.org/wiki/Trees_of_New_York_City)
 * [New York City Evolution Animation](https://vimeo.com/297249350)
+* [1660 New Amsterdam details spreadsheet](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing)
 
 1609:
 <img width="1554" alt="1609 Manhattan Annotated" src="https://github.com/TimeWalkOrg/Manhattan/assets/694013/eb62a202-d149-40c8-aa3a-a4c73ac403dc">
