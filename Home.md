@@ -11,12 +11,18 @@
 * Like Wikipedia, TimeWalk will be an open-source, ever-evolving document.  Qualified users will be able to leave edit notes on objects (e.g. "this house actually had 3 stories and yellow stucco exterior: source = xxx").  Qualified 3D artists can then be employed to make those edits.
 * Ideally, historically-knowledgeable volunteers can provide these edits.  Where funds are required to hire 3D artists and animators, we will raise funds through a 501c3 non-profit (as [Wikipedia does now](https://donate.wikipedia.org/wiki/FAQ#:~:text=Unlike%20other%20top%20websites%2C%20Wikipedia,donation%20being%20about%20%2415%20USD.)).
 
-Our first three time periods we will build are:
+# TimeWalk Manhattan - first time periods
 1. 1609 Manahatta ("[Lenapehoking](https://github.com/TimeWalkOrg/Manhattan/wiki/1609-Lenapehoking)") as it was when Henry Hudson first sailed up the Hudson River
 2. 1660 New Amsterdam: Dutch colonists had built ~350 houses, taverns, as well as a fort and windmill on the tip of Manhattan.  [Population ~2,500](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing).
 3. 1776 New York: The British took over in 1664 and grew the city northward past the Wall.  [Population ~22,000](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing).  Note that 2026 will be the 250th anniversary of the American Revolution.  Goal is to complete our 1776 version well before then!
 
-### General References
+# TimeWalk Inspirations - Time Travel
+* [The Time Machine (1960)](https://youtu.be/M0qR7BiIWJE)
+* [The Time Machine (2002)](https://www.youtube.com/watch?v=W9SemYK9HEw&t=2s)
+* [San Francisco 1906 (pre-earthquake)](https://www.youtube.com/watch?v=VO_1AdYRGW8)
+
+
+# General New York Map References
 * [The Iconography of New York City](https://archive.org/details/iconographyofman01stok/page/n13/mode/2up?view=theater)
 * [Eric Sanderson's 2009 TED talk on the Manahatta Project](https://www.ted.com/talks/eric_sanderson_new_york_before_the_city)
 * [New Amsterdam - Wikipedia](https://en.wikipedia.org/wiki/New_Amsterdam)
