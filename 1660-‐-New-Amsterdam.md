@@ -15,3 +15,8 @@ Check the following sources
 # 1660 Buildings
 * [See github ](https://github.com/TimeWalkOrg/Manhattan-buildings) for "staging" versions of buildings.  Moving them to the manhattan repo as of 9/15/2023.
 * Spreadsheet of buildings and population [here on Google Sheets](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing)
+
+# 1664 British Takeover: New York
+British naval flag c.1664 (reversed to be useable in Unreal)
+
+![British_1664_flag](https://github.com/TimeWalkOrg/Manhattan/assets/694013/d2a3a475-a8cd-4b7d-8735-f9a2e55e4526)
