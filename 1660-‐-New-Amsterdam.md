@@ -6,3 +6,8 @@ It is best described in the [British Headquarters Map of 1782](https://www.david
 
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/2a123018-dae5-488a-b46a-88bc43e29cee)
+
+# 1660 Street Scenes
+Check the following sources
+- https://github.com/TimeWalkOrg/Manhattan-buildings/issues/5
+- https://github.com/TimeWalkOrg/Manhattan-buildings/wiki/1660-New-Amsterdam-Street-Scenes
