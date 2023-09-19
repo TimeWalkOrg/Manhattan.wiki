@@ -11,3 +11,7 @@ It is best described in the [British Headquarters Map of 1782](https://www.david
 Check the following sources
 - https://github.com/TimeWalkOrg/Manhattan-buildings/issues/5
 - https://github.com/TimeWalkOrg/Manhattan-buildings/wiki/1660-New-Amsterdam-Street-Scenes
+
+# 1660 Buildings
+* [See github ](https://github.com/TimeWalkOrg/Manhattan-buildings) for "staging" versions of buildings.  Moving them to the manhattan repo as of 9/15/2023.
+* Spreadsheet of buildings and population [here on Google Sheets](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing)
