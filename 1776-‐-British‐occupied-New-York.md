@@ -3,6 +3,8 @@ At the start of the Revolutionary War, the British surrounded Manhattan and took
 Sources:
 - 1776 Map of New York: https://digitalcollections.nypl.org/items/ee2f1060-d488-0135-3577-67321a8090bc
 - British Invasion: https://en.wikipedia.org/wiki/Battle_of_Fort_Washington
+- [Multiple references and images](https://www.history101.nyc/new-york-city-in-the-1700s)
+- [The Bowling Green](https://www.boweryboyshistory.com/2015/03/ten-images-of-bowling-green-and-ten-facts-about-its-marvelous-history.html)
 - Fire: https://en.wikipedia.org/wiki/Great_Fire_of_New_York_(1776)
 
 Note original Trinity Church on left, prominent British flag above "Fort George"
