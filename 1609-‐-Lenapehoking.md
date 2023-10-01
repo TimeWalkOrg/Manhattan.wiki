@@ -11,7 +11,10 @@
 * [Details of Henry Hudson's first visit to Manhattan (third voyage)](http://www.ianchadwick.com/hudson/hudson_03.htm)
 
 # Terrain details from “Manahatta”
-* tbd
+* Order the book [Manahatta](https://a.co/d/cUaUxn1): tons of info!
+* My notes on specific lower-Manhattan terrain details follows:
+* tbd...
+
 
 # 1609 Buildings
 References for Lenape buildings, objects, etc.:
