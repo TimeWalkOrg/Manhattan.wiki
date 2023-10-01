@@ -10,6 +10,9 @@
 * [Dutch New York video excerpt](https://ny.pbslearningmedia.org/resource/nys09.soc.k-6.statloc.lenape/mannahatta-1609/)
 * [Details of Henry Hudson's first visit to Manhattan (third voyage)](http://www.ianchadwick.com/hudson/hudson_03.htm)
 
+# Terrain details from “Manahatta”
+* tbd
+
 # 1609 Buildings
 References for Lenape buildings, objects, etc.:
 * https://collaborativehistory.gse.upenn.edu/stories/original-people-and-their-land-lenape-pre-history-18th-century
