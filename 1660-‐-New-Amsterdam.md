@@ -13,8 +13,8 @@ Check the following sources
 - https://github.com/TimeWalkOrg/Manhattan-buildings/wiki/1660-New-Amsterdam-Street-Scenes
 
 # 1660 Buildings
-* [See github ](https://github.com/TimeWalkOrg/Manhattan-buildings) for "staging" versions of buildings.  Moving them to the manhattan repo as of 9/15/2023.
 * Spreadsheet of buildings and population [here on Google Sheets](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing)
+* Useful book: [The Iconography of Manhattan Island](https://archive.org/details/ldpd_5800727_001/page/n57/mode/2up) (1498-1909)
 
 # 1664 British Takeover: New York
 British naval flag c.1664 (reversed to be useable in Unreal)
