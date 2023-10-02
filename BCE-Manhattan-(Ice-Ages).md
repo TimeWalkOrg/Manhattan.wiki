@@ -1,6 +1,6 @@
 We'd also like to create a "20,000BC" level to show how Manhattan looked during the last ice age, when it was covered by the 300-600m thick [Laurentide Ice Sheet](https://en.wikipedia.org/wiki/Laurentide_Ice_Sheet).  This could be a lower-resolution version of the landscape (since users won't be able to "walk around" under the ice) and optimized for animating the glacier's advance and retreat.
 
-## Ice Thickness 300m
+## Ice Thickness: ~300m
 Estimates vary, but let's assume the thickness of the ice sheet over Manhattan as of 20K BCE was **300m **(1000 ft).  The ice sheet was up to 2 miles (3200m) thick in places, but likely much thinner at the "edges".  Manhattan was near the edge of the ice sheet.
 
 ## Reference Videos and Articles
