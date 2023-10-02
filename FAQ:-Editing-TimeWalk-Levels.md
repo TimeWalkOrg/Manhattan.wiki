@@ -5,3 +5,8 @@ Editing Unreal Engine is complicated. If you notice an error, start by adding a 
 
 ## Landscapes (terrain)
 - tbd
+
+## Map Alignment
+- To see the map overlays inside the editor, just drag and drop the "Geo2021" blueprint into the level and adjust the transforms as below.  But keep in mind that you have to remove it again at runtime, otherwise it won't work properly!
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/76a606b6-145e-4bd3-8fcc-45fef7de1280)
