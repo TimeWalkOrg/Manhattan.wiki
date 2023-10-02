@@ -1,3 +1,6 @@
+# General References on 1660
+* Excellent resources (tax lots, owners, etc.) at the [New Amsterdam History Center](https://encyclopedia.nahc-mapping.org/place-list)
+
 # 1660 Terrain
 The terrain on which New Amsterdam was built.
 We will place 3D models of New Amsterdam buildings on a UE5 model of this terrain.  
