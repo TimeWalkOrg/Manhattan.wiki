@@ -1,6 +1,10 @@
-At the start of the Revolutionary War, the British surrounded Manhattan and took over the city.  It was occupied for 7 years.  A huge fire burned 25% of the buildings soon after the occupation.  We need to reconstruct the city as it was just before that invasion and fire.
+At the start of the Revolutionary War, the British surrounded Manhattan and took over the city.  It was occupied for 7 years.  A huge fire burned 25% of the buildings soon after the occupation.  We need to reconstruct the city as it was just before that invasion and fire.  Our best sources are the "British Headquarters Map" (made in 1782 but very high resolution and probably not too different), and the 1775 John Montresor Map.  Where they disagree, let's defer to the Montresor Map.
 
-Sources:
+## Terrain Map References:
+* 1782 British Headquarters Map ([online version, can overlay with modern Manhattan map](https://davidrumsey.oldmapsonline.org/maps/7a71ee02-2f9b-5987-9800-c168c766cfa3/view)).  File version attached below.
+* 1775 John Montressor Map (attached below)
+
+## Other Sources
 - 1776 Map of New York: https://digitalcollections.nypl.org/items/ee2f1060-d488-0135-3577-67321a8090bc
 - British Invasion: https://en.wikipedia.org/wiki/Battle_of_Fort_Washington
 - [Multiple references and images](https://www.history101.nyc/new-york-city-in-the-1700s)
