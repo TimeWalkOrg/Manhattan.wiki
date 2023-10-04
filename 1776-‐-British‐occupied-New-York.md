@@ -4,6 +4,9 @@ At the start of the Revolutionary War, the British surrounded Manhattan and took
 * 1782 British Headquarters Map ([online version, can overlay with modern Manhattan map](https://davidrumsey.oldmapsonline.org/maps/7a71ee02-2f9b-5987-9800-c168c766cfa3/view)). (will post large file via Slack)
 * 1775 John Montressor Map (will post large file via Slack)
 
+## Building Design:
+* Quora: "[What did New York City look like in 1776 and during the American Revolution](https://www.quora.com/What-did-New-York-City-look-like-in-1776-and-during-the-American-Revolution-specifically-around-the-time-Alexander-Hamilton-lived-there)" (Awesome examples: some pasted in below)
+
 ## Other Sources
 - 1776 Map of New York: https://digitalcollections.nypl.org/items/ee2f1060-d488-0135-3577-67321a8090bc
 - British Invasion: https://en.wikipedia.org/wiki/Battle_of_Fort_Washington
@@ -11,9 +14,26 @@ At the start of the Revolutionary War, the British surrounded Manhattan and took
 - [The Bowling Green](https://www.boweryboyshistory.com/2015/03/ten-images-of-bowling-green-and-ten-facts-about-its-marvelous-history.html)
 - Fire: https://en.wikipedia.org/wiki/Great_Fire_of_New_York_(1776)
 
-Note original Trinity Church on left, prominent British flag above "Fort George"
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/2f4378e5-c568-476c-b2ca-fd7a2619228a)
+
+## Building Images:
+
+No 2 Broadway:
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/38c3feae-a88a-4213-81ac-f6bb7b8ba311)
+
+Shoreline:
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/146854e6-6069-4483-a69a-0af6f245c39f)
+
+Great Fire of 1776:
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/aff43e50-6fcc-4c9b-9d91-db96a8da4714)
 
 Bowling Green c.1826 (buildings had been replaced after fire):
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/567a1104-8392-4199-ae09-f7e095fbd574)
+
+
+Note original Trinity Church on left, prominent British flag above "Fort George"
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/2f4378e5-c568-476c-b2ca-fd7a2619228a)
+
