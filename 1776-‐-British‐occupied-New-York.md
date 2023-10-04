@@ -25,7 +25,7 @@ Shoreline:
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/146854e6-6069-4483-a69a-0af6f245c39f)
 
-British Invade New York 1776:
+British Invade New York 1776 ([etching](https://www.invaluable.com/auction-lot/revolutionary-war-habermann-francois-xavier-1721--468-c-a16465eb9e)):
 
 ![H0587-L306893276_original](https://github.com/TimeWalkOrg/Manhattan/assets/694013/ebfb1929-be77-45ad-9f6d-2c729d5d485b)
 
