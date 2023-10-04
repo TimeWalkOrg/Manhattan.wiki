@@ -25,6 +25,11 @@ Shoreline:
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/146854e6-6069-4483-a69a-0af6f245c39f)
 
+British Invade New York 1776:
+
+![H0587-L306893276_original](https://github.com/TimeWalkOrg/Manhattan/assets/694013/ebfb1929-be77-45ad-9f6d-2c729d5d485b)
+
+
 Great Fire of 1776:
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/aff43e50-6fcc-4c9b-9d91-db96a8da4714)
