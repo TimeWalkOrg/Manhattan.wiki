@@ -6,7 +6,7 @@ Editing Unreal Engine is complicated. If you notice an error, start by adding a 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/76a606b6-145e-4bd3-8fcc-45fef7de1280)
 
 ## How do I reduce "draw calls" (and improve performance) by merging meshes?
-- After you have placed details like ropes, barrels and other things please merge them into one mesh if they stay static. This can be done in Unreal, Tools->Merge Actors.  Use the option below. Delete the old meshes from the outliner, drag and drop the new merged mesh and set the transforms to zero.
+- After you have placed details like ropes, barrels and other things please merge them into one mesh if they stay static. This can be done in Unreal, Tools->Merge Actors.  Use the option below. Delete the old meshes from the outliner, drag and drop the new merged mesh and set the transforms to zero.  After you have merged the separate single objects into one large object, you have to set the transformations to zero for the merged one. The old objects can be deleted.  See below: there is on option which is called "Pivot Point at Zero".  You need to know where the poisiton is when you drag/drop the new merged mesh into the scene. And if you set pivot point at zero, this position is 0,0,0.
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/51b4657f-2c2e-4f86-94ed-949ebdac5e4f)
 
