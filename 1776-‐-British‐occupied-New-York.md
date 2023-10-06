@@ -29,6 +29,16 @@ British Invade New York 1776 ([etching](https://www.invaluable.com/auction-lot/r
 
 ![H0587-L306893276_original](https://github.com/TimeWalkOrg/Manhattan/assets/694013/ebfb1929-be77-45ad-9f6d-2c729d5d485b)
 
+[Federal Hall](https://en.wikipedia.org/wiki/Federal_Hall?wprov=sfti1) (on Wall Street):
+
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/cdefc96c-34ab-4b25-b37c-113841901117)
+
+Scenes from HBO series “John Adams”:
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/c898c753-9524-4bf1-8446-223a08013212)
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/22d2ab41-ff7b-48b4-a42c-9f39fb0802f3)
+
 
 Great Fire of 1776:
 
