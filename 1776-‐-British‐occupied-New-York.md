@@ -55,8 +55,6 @@ Great Fire of 1776:
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/aff43e50-6fcc-4c9b-9d91-db96a8da4714)
 
-Bowling Green c.1826 (buildings had been replaced after fire):
-
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/567a1104-8392-4199-ae09-f7e095fbd574)
+- Animated [progression of the fire](https://vimeo.com/421202770?from=outro-embed)
 
 
