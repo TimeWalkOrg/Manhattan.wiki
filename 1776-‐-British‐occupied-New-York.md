@@ -50,6 +50,10 @@ Bowling Green c.1826 (buildings had been replaced after fire):
 
 ## [Trinity Church](https://en.wikipedia.org/wiki/Trinity_Church_(Manhattan))
 There were 3 incarnations of the famous Trinity Church (on Broadway at Wall Street).  In 1776, the "First" Trinity Church was still standing, but was burned in the Fire of 1776. 
+
+The First (1698-1776) Trinity Church on right.  Note that it faces west (toward the Hudson River), unlike later incarnations.
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/6b83668f-4025-4b00-9bb8-089286b0ac2d)
+
 https://www.savingny.com/appendix24.html
 
 Note original Trinity Church on left, prominent British flag above "Fort George"
