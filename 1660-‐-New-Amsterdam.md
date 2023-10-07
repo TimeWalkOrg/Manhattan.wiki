@@ -1,5 +1,6 @@
 # General References on 1660
 * Excellent resources (tax lots, owners, etc.) at the [New Amsterdam History Center](https://encyclopedia.nahc-mapping.org/place-list)
+* podcast history: https://www.boweryboyshistory.com/2018/09/life-in-new-amsterdam-how-the-dutch-built-the-foundations-of-new-york-city-history.html
 
 # 1660 Terrain
 The terrain on which New Amsterdam was built.
