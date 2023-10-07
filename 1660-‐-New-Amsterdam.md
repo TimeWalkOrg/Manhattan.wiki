@@ -14,6 +14,7 @@ It is best described in the [British Headquarters Map of 1782](https://www.david
 # 1660 Street Scenes
 Check the following sources
 - https://github.com/TimeWalkOrg/Manhattan-buildings/issues/5
+- [Pigs were everywhere](https://www.newyorkalmanack.com/2023/02/new-york-pork-pigs-on-broadway/)!
 - https://github.com/TimeWalkOrg/Manhattan-buildings/wiki/1660-New-Amsterdam-Street-Scenes
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/23dc9615-89f1-41cb-bb06-41c819f1e69e)
