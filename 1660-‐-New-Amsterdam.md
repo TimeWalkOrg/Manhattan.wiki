@@ -16,6 +16,9 @@ Check the following sources
 - https://github.com/TimeWalkOrg/Manhattan-buildings/issues/5
 - https://github.com/TimeWalkOrg/Manhattan-buildings/wiki/1660-New-Amsterdam-Street-Scenes
 
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/23dc9615-89f1-41cb-bb06-41c819f1e69e)
+
+
 # 1660 Buildings
 * Spreadsheet of buildings and population [here on Google Sheets](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing)
 * Useful book: [The Iconography of Manhattan Island](https://archive.org/details/ldpd_5800727_001/page/n57/mode/2up) (1498-1909)
