@@ -13,7 +13,9 @@
 # Terrain details from “Manahatta”
 * Order the book [Manahatta](https://a.co/d/cUaUxn1): tons of info!
 * My notes on specific lower-Manhattan terrain details follows:
-* tbd...
+* Sample photos from an untouched native Manhattan forest (at the NY Botanical Garden, October 6, 2023):
+
+
 
 
 # 1609 Buildings
