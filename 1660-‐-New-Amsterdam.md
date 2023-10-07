@@ -19,6 +19,9 @@ Check the following sources
 * Spreadsheet of buildings and population [here on Google Sheets](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing)
 * Useful book: [The Iconography of Manhattan Island](https://archive.org/details/ldpd_5800727_001/page/n57/mode/2up) (1498-1909)
 
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/652f6637-4500-48cf-a92e-7956e97b8210)
+
+
 # 1664 British Takeover: New York
 British naval flag c.1664 (reversed to be useable in Unreal)
 
