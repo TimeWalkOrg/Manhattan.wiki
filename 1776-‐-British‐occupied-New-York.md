@@ -1,10 +1,10 @@
 At the start of the Revolutionary War, the British surrounded Manhattan and took over the city.  It was occupied for 7 years.  A huge fire burned 25% of the buildings soon after the occupation.  We need to reconstruct the city as it was just before that invasion and fire.  Our best sources are the "British Headquarters Map" (made in 1782 but very high resolution and probably not too different), and the 1775 John Montresor Map.  Where they disagree, let's defer to the Montresor Map.
 
-## Terrain Map References:
+## Terrain Map References
 * 1782 British Headquarters Map ([online version, can overlay with modern Manhattan map](https://davidrumsey.oldmapsonline.org/maps/7a71ee02-2f9b-5987-9800-c168c766cfa3/view)). (will post large file via Slack)
 * 1775 John Montressor Map (will post large file via Slack)
 
-## Building Design:
+## Building Design
 * Quora: "[What did New York City look like in 1776 and during the American Revolution](https://www.quora.com/What-did-New-York-City-look-like-in-1776-and-during-the-American-Revolution-specifically-around-the-time-Alexander-Hamilton-lived-there)" (Awesome examples: some pasted in below)
 
 ## Other Sources
@@ -15,7 +15,7 @@ At the start of the Revolutionary War, the British surrounded Manhattan and took
 - Fire: https://en.wikipedia.org/wiki/Great_Fire_of_New_York_(1776)
 
 
-## Building Images:
+## Building Images
 
 No 2 Broadway:
 
@@ -48,6 +48,9 @@ Bowling Green c.1826 (buildings had been replaced after fire):
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/567a1104-8392-4199-ae09-f7e095fbd574)
 
+## [Trinity Church](https://en.wikipedia.org/wiki/Trinity_Church_(Manhattan))
+There were 3 incarnations of the famous Trinity Church (on Broadway at Wall Street).  In 1776, the "First" Trinity Church was still standing, but was burned in the Fire of 1776. 
+https://www.savingny.com/appendix24.html
 
 Note original Trinity Church on left, prominent British flag above "Fort George"
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/2f4378e5-c568-476c-b2ca-fd7a2619228a)
