@@ -11,5 +11,9 @@ Estimates vary, but let's assume the thickness of the ice sheet over Manhattan a
 * "[New York City in the Ice Age](https://www.youtube.com/watch?v=1qSvYgiiYug)"
 * Wikipedia on [Laurentide Ice Sheet](https://en.wikipedia.org/wiki/Laurentide_Ice_Sheet)
 
+## Reference Images
+
+Actual glaciers in Greenland:
+![5DE66931-04EC-4160-A324-41A5ED6861BB_1_105_c](https://github.com/TimeWalkOrg/Manhattan/assets/694013/bafb2b3a-f578-4e08-a193-5f3e4658aafc)
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/44df438c-267d-416d-95b9-096987bdd1fd)
