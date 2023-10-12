@@ -30,8 +30,8 @@ To change the stream and road paths you have to open the the "Landscape Mode" Fr
 
 ## How do I alter terrain height?
 Heigt and terrain textures are also controlled trough the "Landscape Mode" Inside the Sculpt and Paint tabs there are several options to modify the terrain.
-![Screenshot 2023-10-12 194802](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/1b91cc0a-3bb0-4728-adfd-feef65edbc79)
-![Screenshot 2023-10-12 194744](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/0276651d-d415-4c55-b8f0-e1cd9485ab9d)
+![Screenshot 2023-10-12 194744](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/e4984e46-e0df-493a-b473-78fa6cb89e29)
+
 
 ## How do I change animal types and behaviors?
 - tbd
