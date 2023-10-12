@@ -19,6 +19,11 @@ If you want t re-simulate the vegetation again, you have to do it from the PCGVo
 ![Screenshot 2023-10-12 192324](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/37220e91-d1ff-4940-8752-e3afce076416)
 PCGVolume1-13 are for the stream vegetation. PCGVolumeForrest_1-3 are for the foreground trees and PCGVolumeForrest_1_BG_2-9 are background trees.
 ## How do I change the species of trees/plants in an area?
+To change the vegetation species you have to open the PCG graph which is accessible from the PCG Volume.
+![Screenshot 2023-10-12 193059](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/24c1ab78-969c-451e-a510-37989059c7c4)
+When you double click on the PCGGraph will open, from there you can acces the "Static Mesh Spawner" with the vegetetation meshes which you can replace.
+![Screenshot 2023-10-12 193301](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/af586a5d-9ec2-420d-9eec-b3a814f758e4)
+
 ## How do I change path of a road or stream?
 - tbd
 ## How do I alter terrain height?
