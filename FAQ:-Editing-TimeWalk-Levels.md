@@ -25,7 +25,9 @@ When you double click on the PCGGraph will open, from there you can acces the "S
 ![Screenshot 2023-10-12 193301](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/af586a5d-9ec2-420d-9eec-b3a814f758e4)
 
 ## How do I change path of a road or stream?
-- tbd
+To change the stream and road paths you have to open the the "Landscape Mode" From there you can edit the splines, Dram new spline with "Ctrl+LMB" on the terrain. The spline width can be edited from the spline points, The spline segment is containing the static mesh which can be changed there.
+![Screenshot 2023-10-12 194041](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/af0a67ca-21ab-4f1f-b9c7-262bceffe578)
+
 ## How do I alter terrain height?
 - tbd
 ## How do I change animal types and behaviors?
