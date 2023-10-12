@@ -12,9 +12,13 @@ Editing Unreal Engine is complicated. If you notice an error, start by adding a 
 
 
 ## How do I add or delete trees from an area? (PCG?)
-- tbd
+Trees and other vegetation is baked through the PCGVolume. To remove them, delete the PCGStamps from the outliner.
+![Screenshot 2023-10-12 191725](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/e7f0853f-324d-4ca5-90a2-5769a0188c50)
+
+If you want t re-simulate the vegetation again, you have to do it from the PCGVolumes. Inside the details->properties you have to check "Activated" and "Is Partitoned" and then press the "Generate" button. After the simulations has finished you can press the "Clear PCG Link" to make PCG Stamps again.
+![Screenshot 2023-10-12 192324](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/37220e91-d1ff-4940-8752-e3afce076416)
+PCGVolume1-13 are for the stream vegetation. PCGVolumeForrest_1-3 are for the foreground trees and PCGVolumeForrest_1_BG_2-9 are background trees.
 ## How do I change the species of trees/plants in an area?
-- tbd
 ## How do I change path of a road or stream?
 - tbd
 ## How do I alter terrain height?
