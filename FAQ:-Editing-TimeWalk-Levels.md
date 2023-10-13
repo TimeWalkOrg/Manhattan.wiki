@@ -32,6 +32,11 @@ To change the stream and road paths you have to open the the "Landscape Mode" Fr
 Heigt and terrain textures are also controlled trough the "Landscape Mode" Inside the Sculpt and Paint tabs there are several options to modify the terrain.
 ![Screenshot 2023-10-12 194744](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/e4984e46-e0df-493a-b473-78fa6cb89e29)
 
+## How do I create a simulated ship?
+The best method to crete swimming objects with a high amount of polygons is with proxy meshes.. The Half Moon Bluerpint has a low res variant for the bottom part of the ship. Only that geometry has to be simulated. Any thing else is a child object of it. 
+![Screenshot 2023-10-13 160746](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/842ca7c6-e093-440e-baad-c2ec5262257d)
+Additional to that you will require the buoyancy component. Inside the details panel you have to adjust the the "Pontoons" which are used for the smimming behavior. They can be visualized with the console command "r.Water.DebugBuoyancy 1".
+![Screenshot 2023-10-13 161520](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/d923911f-8433-4ed3-80d5-ccd28b549296)
 
 ## How do I change animal types and behaviors?
 - tbd
