@@ -53,7 +53,8 @@ TimeWalk depends on the contribution of historians, 3D artists, animators, and s
 
 ## Simulating Ships
 - For high-poly swimming objects like ships, use proxy meshes:
-  1. The Half Moon Blueprint, for instance, employs a low-res variant for the ship's bottom part which is simulated, while other parts are child objects.
+  1. The Half Moon Blueprint, for instance, employs a low-res variant for the ship's bottom part which is simulated, while other parts are child objects 
+     and not simulated.
   2. Apply the buoyancy component, adjusting the "Pontoons" in the details panel for the desired swimming behavior.
   3. Visualize with the console command "r.Water.DebugBuoyancy 1".
 
