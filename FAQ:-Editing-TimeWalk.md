@@ -62,3 +62,10 @@ TimeWalk depends on the contribution of historians, 3D artists, animators, and s
 ![Screenshot 2023-10-13 161520](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/d923911f-8433-4ed3-80d5-ccd28b549296)
 
 Note that for historians & other non-technical contributors, we have built a comment system that allows TimeWalk visitors to leave "notes" on any building or object in the world. "This building had only 3 stories and was yellow (source...)" for example. We will then convert these comments into Github Issues, and automate that process eventually.
+
+## Adding dynamic doors
+To create dynamic doors you will need a simple box collision for the doors static mesh. It's important to scale the box slightly smaller then the doors height and widht and the depth should be slightly bigger. It has to be done that way to avoid overlaps with other collision object..
+![Screenshot 2023-10-15 134153](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/6f46a4c8-bdc5-4c37-9776-1eafc15be856)
+The next step is enabling "Simulate Physics" and adjust the constraints inside the details panel for the door component inside the BP.
+![Screenshot 2023-10-15 134332](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/08b0a101-785d-4d1a-a3f3-6fd13104df21)
+
