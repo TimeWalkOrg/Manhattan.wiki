@@ -3,7 +3,7 @@ TimeWalk depends on the contribution of historians, 3D artists, animators, and s
 ## Map Alignment
 - Correct object positioning is crucial. To see map overlays in the editor:
   1. Locate and drag the "Geo2021" blueprint into the level from the content browser.
-  2. Adjust the transforms of the Geo2021 object to (79090, -2760, -75420).
+  2. Adjust the transforms of the Geo2021 object to (X=70645.0,Y=-3991.0,Z=-75420.0)
   3. Remember to remove the "Geo2021" blueprint before runtime to ensure proper functionality!
 
 ## Reducing "Draw Calls" by Merging Meshes
