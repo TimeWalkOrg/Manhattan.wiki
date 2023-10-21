@@ -15,7 +15,26 @@ Optional:
 - Alter the "**[Loading Range](https://forums.unrealengine.com/t/world-partition-disappear-everytime-i-render-queue/775740)**" (under World Settings/Runtime Settings).  Default is 76800 (0.78km).  Try larger numbers.
 - Enable **hardware ray tracing** (Edit → Project Settings → Engine → Rendering) if your graphics card supports it
 
-
 LOD screen size settings:
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/5b276b96-3865-41dd-a114-d49fd7d206f5)
+
+## Enabling VR
+Was able to run a VR session using a Meta Quest 3 tethered to a high-end PC (via "Quest Link").  See branch "vr-test".  Changes made:
+- Use Quest 3 connected via USB cable to PC, load "Quest Link" (so that PC is driving graphics and running app)
+- In project: install XR plugins below:
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/77b0fc01-4d8a-4364-8e80-a60da44983f4)
+
+- Copy XR-related assets from a basic UE5.3 "Virtual Reality" game.  Open a new blank VR project, then copy over assets
+  - Find these assets in Content Manager, right-click on each, choose "Asset Actions/Migrate..." and copy to Manhattan project Content folder
+  - VRGameMode (game mode blueprint)
+  - other?
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/9402508b-6a36-4347-8e3b-78d94759a822)
+
+- In Manhattan project, open Edit/Project Settings, set Default Game Mode:
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/cb99ea32-ec22-4765-b28b-5a84af0a6dec)
+
+- Other changes (tbd from vr-test)...
