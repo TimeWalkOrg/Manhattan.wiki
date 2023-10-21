@@ -24,6 +24,7 @@ Check the following sources
 # 1660 Buildings
 * Spreadsheet of buildings and population [here on Google Sheets](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing)
 * Useful book: [The Iconography of Manhattan Island](https://archive.org/details/ldpd_5800727_001/page/n57/mode/2up) (1498-1909)
+* Plenty of [brick houses](http://www.westjerseyhistory.org/articles/brickmaking/#:~:text=,features%20of%20a%20Dutch%20town)!
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/652f6637-4500-48cf-a92e-7956e97b8210)
 
