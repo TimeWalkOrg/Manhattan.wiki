@@ -35,7 +35,7 @@ TimeWalk depends on the contribution of historians, 3D artists, animators, and s
 
 ## Altering Road or Stream Paths
 - To edit splines for streams and roads:
-  1. Open "Landscape Mode" from the modes panel.
+  1. Open "Landscape Mode" from the modes panel.  Then choose the "Manage" tab and select "Splines" to be able to work on road splines.
   2. Draw new splines with "Ctrl+LMB" on the terrain.
   3. Adjust spline width at the spline points.
   4. The static mesh for the spline segment can also be altered in the Details panel.
