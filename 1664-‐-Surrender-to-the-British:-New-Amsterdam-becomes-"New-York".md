@@ -1,5 +1,5 @@
 ### Text excerpt
-A letter to the Directors of the Dutch West India Company explaining why they surrendered.  Notice the snarky complaint about the lack of gunpowder and other defenses ("in consequence of your Honors' neglect and forgetfulness of your promise"):
+A letter to the Directors of the Dutch West India Company explaining their September 1664 surrender to the British.
 
 > The Court resolves to write the following to the Lords Directors:
 > Right Honorable: Prudent Lords, the Lords Directors of the Honorable West
