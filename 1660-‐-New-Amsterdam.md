@@ -31,6 +31,9 @@ Check the following sources
 
 
 # 1664 British Takeover: New York
-British naval flag c.1664 (reversed to be useable in Unreal)
+Description of the surrender of New Amsterdam to the British in NYC Records ([Court Minutes of New Amsterdam, translated](https://nycma.lunaimaging.com/luna/servlet/media/book/showBook/NYCMA~12~12~16~1206314)):
 
-![British_1664_flag](https://github.com/TimeWalkOrg/Manhattan/assets/694013/d2a3a475-a8cd-4b7d-8735-f9a2e55e4526)
+<img width="722" alt="image" src="https://github.com/TimeWalkOrg/Manhattan/assets/694013/0867304c-80be-4a17-b917-26ce69137c3e">
+
+<img width="341" alt="image" src="https://github.com/TimeWalkOrg/Manhattan/assets/694013/06b9f076-0a9f-420f-ac40-0685b99fcfc9">
+
