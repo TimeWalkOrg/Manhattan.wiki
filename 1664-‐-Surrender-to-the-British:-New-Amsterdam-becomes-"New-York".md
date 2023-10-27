@@ -1,7 +1,5 @@
-
-
-
-Text excerpt below.  A letter to the Directors of the Dutch West India Company explaining why they surrendered.  Notice the snarky complaint about the lack of gunpowder and other defenses ("in consequence of your Honors' neglect and forgetfulness of your promise"):
+### Text excerpt
+A letter to the Directors of the Dutch West India Company explaining why they surrendered.  Notice the snarky complaint about the lack of gunpowder and other defenses ("in consequence of your Honors' neglect and forgetfulness of your promise"):
 
 > The Court resolves to write the following to the Lords Directors:
 > Right Honorable: Prudent Lords, the Lords Directors of the Honorable West
@@ -25,4 +23,8 @@ Text excerpt below.  A letter to the Directors of the Dutch West India Company e
 > * Isaack Grevenraat, Nicolaas de Meyer. 
 > * At the side was: Done in Jorck heretofore named Amsterdam in  New Netherland Anno 1664 the 16th September.
 
+Source: Description of the surrender of New Amsterdam to the British from NYC Records ([Court Minutes of New Amsterdam, translated](https://nycma.lunaimaging.com/luna/servlet/media/book/showBook/NYCMA~12~12~16~1206314)):
 
+<img width="722" alt="image" src="https://github.com/TimeWalkOrg/Manhattan/assets/694013/0867304c-80be-4a17-b917-26ce69137c3e">
+
+<img width="341" alt="image" src="https://github.com/TimeWalkOrg/Manhattan/assets/694013/06b9f076-0a9f-420f-ac40-0685b99fcfc9">
