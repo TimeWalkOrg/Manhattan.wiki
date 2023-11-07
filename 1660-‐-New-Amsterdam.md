@@ -29,3 +29,11 @@ Check the following sources
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/652f6637-4500-48cf-a92e-7956e97b8210)
 
+# Maps
+* [Castello Plan](https://en.wikipedia.org/wiki/Castello_Plan#/media/File:Castelloplan.jpg) (1660) - redrawn in 1916 by [John Wolcott Adams](https://en.wikipedia.org/wiki/John_Wolcott_Adams) and [Isaac Newton Phelps Stokes](https://en.wikipedia.org/wiki/Isaac_Newton_Phelps_Stokes)
+* [Stokes Key](https://en.wikipedia.org/wiki/Isaac_Newton_Phelps_Stokes) to Castello Plan (1660)
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/146ddf04-cce9-4e37-911b-1a71d1a74937)
+
+
+
