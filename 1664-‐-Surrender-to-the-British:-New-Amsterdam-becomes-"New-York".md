@@ -46,6 +46,13 @@ Commissioners from both sides were appointed to negotiate terms.
 The capitulation was concluded as per the terms laid out in the annexed articles.
 The exact day when the frigates surrounded New Amsterdam is not given in this account, but it can be inferred that the sequence of events leading up to the surrender happened quickly over a matter of days after the initial arrival of the British fleet. The final surrender was signed on September 16, 1664.
 
+Excerpts from Stokes' "The Iconography of Manhattan Island".  For any date ranges listed, the 2nd date is the "actual" Gregorian date that maps to our own calendars:
+
+![E186C9D3-75AF-482C-B243-73F1BAB11C6D_1_105_c](https://github.com/TimeWalkOrg/Manhattan/assets/694013/1611731a-30d0-4490-9d66-9291719a6e33)
+
+![14366312-46C8-4AC0-B4B7-B587152CA67F_1_105_c](https://github.com/TimeWalkOrg/Manhattan/assets/694013/ae41cc6d-d8c7-4616-8e1e-4696bc893b87)
+
+![D13938E4-4C0F-45F6-8447-03E96EF7E36C_1_105_c](https://github.com/TimeWalkOrg/Manhattan/assets/694013/f0caed5e-f6fb-48b0-ae3d-6a156e3efcc4)
 
 
 
