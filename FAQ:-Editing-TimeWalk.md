@@ -19,7 +19,7 @@ TimeWalk depends on the contribution of historians, 3D artists, animators, and s
 - Vegetation is managed through the PCGVolume:
   1. To remove vegetation, delete the relevant PCGStamps from the outliner.
   2. To regenerate vegetation, navigate to PCGVolumes in the World Outliner, check "Activated" and "Is Partitioned" in the details->properties, then click "Generate".
-  3. Once completed, hit "Clear PCG Link" to bake the PCG Stamps again.
+  3. Then UN-check "Activated" and "Is Partitioned" 
 
 ![Screenshot 2023-10-12 191725](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/e7f0853f-324d-4ca5-90a2-5769a0188c50)
 ![Screenshot 2023-10-12 192324](https://github.com/TimeWalkOrg/Manhattan/assets/9035271/37220e91-d1ff-4940-8752-e3afce076416)
