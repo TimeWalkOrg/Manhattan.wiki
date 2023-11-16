@@ -30,6 +30,7 @@
 * [1811 Grid Plan - shows before and after terrain](https://thegreatestgrid.mcny.org/greatest-grid/before-the-grid)
 * [Wikipedia Trees of NYC](https://en.wikipedia.org/wiki/Trees_of_New_York_City)
 * [New York City Evolution Animation](https://vimeo.com/297249350)
+* [Water Map by Viele](https://www.nypl.org/events/exhibitions/galleries/new-york-city/item/11316#:~:text=The%20map%20took%20more%20than,built%20on%20preexisting%20underground%20waterways.)
 * [1660 New Amsterdam details spreadsheet](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing)
 
 1609:
