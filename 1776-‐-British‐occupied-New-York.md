@@ -20,6 +20,9 @@ At the start of the Revolutionary War, the British surrounded Manhattan and took
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/18f94500-bc8d-4728-af80-6e605ecaf3bf)
 Note "occupied New York" details like: fire damage on left of Bowling Green, missing George III statue, actual bowling green.
 
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/ff4d4cab-f862-42e8-a0d7-8bea9b071be4)
+Looking west on Wall Street toward burned Trinity Church.  Federal Hall on right?
+
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/a21db10d-fdf1-45bc-8a34-a1ee5e5a886a)
 
 
