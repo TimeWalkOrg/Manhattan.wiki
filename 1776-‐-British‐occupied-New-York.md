@@ -16,7 +16,7 @@ At the start of the Revolutionary War, the British surrounded Manhattan and took
 - Fire: https://en.wikipedia.org/wiki/Great_Fire_of_New_York_(1776)
 
 ## Building Design Examples
-- Assassin's Creed III has a detailed 1776 New York City
+- Assassin's Creed III has a detailed 1776 New York City ([full video tour here](https://www.youtube.com/watch?v=7wdlOOSTVXE))
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/18f94500-bc8d-4728-af80-6e605ecaf3bf)
 Note "occupied New York" details like: fire damage on left of Bowling Green, missing George III statue, actual bowling green.
 
