@@ -18,6 +18,8 @@ At the start of the Revolutionary War, the British surrounded Manhattan and took
 ## Building Design Examples
 - Assassin's Creed III has a detailed 1776 New York City
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/18f94500-bc8d-4728-af80-6e605ecaf3bf)
+Note "occupied New York" details like: fire damage on left of Bowling Green, missing George III statue, actual bowling green.
+
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/a21db10d-fdf1-45bc-8a34-a1ee5e5a886a)
 
 
