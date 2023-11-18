@@ -69,7 +69,7 @@ Great Fire of 1776:
 
 - Animated [progression of the fire](https://vimeo.com/421202770?from=outro-embed)
 
-Bowling Green:
+Bowling Green ([Wikipedia](https://en.wikipedia.org/wiki/Bowling_Green_(New_York_City))):
 - [Iron fence](https://www.atlasobscura.com/places/the-oldest-fence-in-new-york-new-york-new-york) still standing today
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/3e7936ad-b0fd-4b41-b022-7bbe0e89d585)
