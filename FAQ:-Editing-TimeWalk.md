@@ -3,9 +3,9 @@ TimeWalk depends on the contribution of historians, 3D artists, animators, and s
 ## Map Alignment
 - Correct object positioning is crucial. There are unique blueprints for each of the overlay maps.  They are named "geo_1609_Blueprint", "geo_1660_Blueprint", etc.  
 - The transform (location, rotation, scale) used to display each map is recorded in the Blueprint for each map.  
-- To edit this, you need to drag each "geo" blueprint out onto the Level, then edit its transforms to make sure it is positioned correctly, then copy that location and paste it back into the original blueprint for that "geo".  
+- To edit this, you need to drag each "geo" blueprint out onto the Level, then edit its transforms to make sure it is positioned correctly, then copy that location and paste it back into the "Spawn Transform" in the "TimeWalkPlayerController" for that year.  
 - Remember to remove the "geo" blueprint you dragged into the level before runtime to ensure proper functionality!
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/a7adec1a-9127-4f3b-a4b8-3f3782bd461d)
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/2b77cf77-2674-4c7a-9a7e-67330a86abf6)
 
 
 ## Reducing "Draw Calls" by Merging Meshes
