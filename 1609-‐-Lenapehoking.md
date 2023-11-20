@@ -31,3 +31,7 @@ References for Lenape buildings, objects, etc.:
 * [Werpoes repository](https://github.com/TimeWalkOrg/Werpoes) (modeling wigwams, etc.)
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/70d63aa8-ba82-44e7-beaf-3d3421e837e8)
+
+# Shell Mounds (Middens)
+* per "[The Big Oyster](https://www.amazon.com/Big-Oyster-History-Half-Shell/dp/0345476395)" book and [historical records](https://www.atlasobscura.com/articles/the-voluminous-shell-heaps-hidden-in-plain-sight-all-over-nyc). 
+* There was a midden [near Pearl Street](https://www.frauncestavernmuseum.org/pearls-of-old-new-york) and near Collect Pond.
