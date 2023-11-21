@@ -6,6 +6,7 @@ At the start of the Revolutionary War, the British surrounded Manhattan and took
 
 ## Building Design
 * Quora: "[What did New York City look like in 1776 and during the American Revolution](https://www.quora.com/What-did-New-York-City-look-like-in-1776-and-during-the-American-Revolution-specifically-around-the-time-Alexander-Hamilton-lived-there)" (Awesome examples: some pasted in below)
+* King George III statue in Bowling Green ([notes and images from our Issues list](https://github.com/TimeWalkOrg/Manhattan/issues/76))
 
 ## Other Sources
 - 1776 Map of New York: https://digitalcollections.nypl.org/items/ee2f1060-d488-0135-3577-67321a8090bc
