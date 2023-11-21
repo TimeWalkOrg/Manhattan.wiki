@@ -71,13 +71,17 @@ Great Fire of 1776:
 - Animated [progression of the fire](https://vimeo.com/421202770?from=outro-embed)
 
 # The Bowling Green (and King George III statue)
-- The Bowling Green ([Wikipedia](https://en.wikipedia.org/wiki/Bowling_Green_(New_York_City))):
+- The Bowling Green ([Wikipedia](https://en.wikipedia.org/wiki/Bowling_Green_(New_York_City)))
+- [Lawn Bowling](https://blogs.scientificamerican.com/anthropology-in-practice/did-people-actually-bowl-at-bowling-green/) on the Bowling Green?
 - [Iron fence](https://www.atlasobscura.com/places/the-oldest-fence-in-new-york-new-york-new-york) still standing today
 - King George III statue:
   - [NY Historical Society](https://emuseum.nyhistory.org/objects/3909/pulling-down-the-statue-of-king-george-iii-new-york-city?ctx=4988c9aa331c08cd9b7659eb91c21fcc43ed6fce&idx=1)
   - [Tearing down the statue](https://allthingsliberty.com/2014/09/the-statue-of-george-iii/)
   - [Recreating the statue](https://diannedurantewriter.com/archives/2558)
   - [Remnants of the statue](https://untappedcities.com/2019/07/03/find-the-remnants-of-king-george-iiis-statue-toppled-in-bowling-green-in-1776/)
+  - [Research on the statue](https://blogs.scientificamerican.com/anthropology-in-practice/the-history-behind-the-king-george-iii-statue-meme/#:~:text=The%20statue%20of%20King%20George,the%20Stamp%20Act%20in%201766.)
+
+
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/3e7936ad-b0fd-4b41-b022-7bbe0e89d585)
 
