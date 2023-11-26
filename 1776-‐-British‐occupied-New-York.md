@@ -7,6 +7,7 @@ At the start of the Revolutionary War, the British surrounded Manhattan and took
 ## Building Design
 * Quora: "[What did New York City look like in 1776 and during the American Revolution](https://www.quora.com/What-did-New-York-City-look-like-in-1776-and-during-the-American-Revolution-specifically-around-the-time-Alexander-Hamilton-lived-there)" (Awesome examples: some pasted in below)
 * King George III statue in Bowling Green ([notes and images from our Issues list](https://github.com/TimeWalkOrg/Manhattan/issues/76))
+* [Francis Xavier Haberman painting](https://fineartamerica.com/featured/1-occupied-new-york-1776-granger.html) of 1776 British troops arriving in New York
 
 ## Other Sources
 - 1776 Map of New York: https://digitalcollections.nypl.org/items/ee2f1060-d488-0135-3577-67321a8090bc
@@ -25,6 +26,9 @@ Note "occupied New York" details like: fire damage on left of Bowling Green, mis
 Looking west on Wall Street toward burned Trinity Church.  Federal Hall on right?
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/a21db10d-fdf1-45bc-8a34-a1ee5e5a886a)
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/eeffa968-7f52-4222-837b-dd5673b92e30)
+
 
 
 ## [Trinity Church](https://en.wikipedia.org/wiki/Trinity_Church_(Manhattan))
