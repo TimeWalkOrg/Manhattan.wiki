@@ -85,9 +85,14 @@ Great Fire of 1776:
   - [Remnants of the statue](https://untappedcities.com/2019/07/03/find-the-remnants-of-king-george-iiis-statue-toppled-in-bowling-green-in-1776/)
   - [Research on the statue](https://blogs.scientificamerican.com/anthropology-in-practice/the-history-behind-the-king-george-iii-statue-meme/#:~:text=The%20statue%20of%20King%20George,the%20Stamp%20Act%20in%201766.)
 
-
-
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/3e7936ad-b0fd-4b41-b022-7bbe0e89d585)
+
+## 1776 City Hall ("Federal Hall")
+- [Wikipedia article](https://en.wikipedia.org/wiki/Federal_Hall)
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/629b45b2-3b59-4db4-8db8-153d0681b087)
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/bc20e09b-8f15-4eca-af5e-a2a0ae7a69ab)
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/08881450-7e6a-4774-a74e-b6aa2770a596)
+
 
 
 
