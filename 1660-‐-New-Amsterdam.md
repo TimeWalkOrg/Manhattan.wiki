@@ -21,6 +21,10 @@ Check the following sources
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/23dc9615-89f1-41cb-bb06-41c819f1e69e)
 
+# Pearl Street
+* Need to confirm whether Pearl Street is along the shoreline (where I have "Water" street now), or is in fact the shoreline street.  Seems likely that Water Street did not exist in 1660 per the drawing below and [this Wikipedia entry](https://en.wikipedia.org/wiki/Pearl_Street_(Manhattan)): "A cow path at first,[[3]](https://en.wikipedia.org/wiki/Pearl_Street_(Manhattan)#cite_note-bilger-3) it was laid out in 1633. It lay along a [beachy](https://en.wikipedia.org/wiki/Beach) area known as the Strand. Its name is an [English](https://en.wikipedia.org/wiki/English_language) translation of the [Dutch](https://en.wikipedia.org/wiki/Dutch_language) Parelstraat (written as Paerlstraet around 1660). The street is visible on the [Castello Plan](https://en.wikipedia.org/wiki/Castello_Plan) along the eastern shore of [New Amsterdam](https://en.wikipedia.org/wiki/New_Amsterdam), together with Schreyers Hook Dock (cf. Amsterdam's [Schreierstoren](https://en.wikipedia.org/wiki/Schreierstoren)) built by [Broad Canal](https://en.wikipedia.org/wiki/Broad_Street_(Manhattan)) as the city's first wharf in 1648.[[4]](https://en.wikipedia.org/wiki/Pearl_Street_(Manhattan)#cite_note-4) It was named for the many [oysters](https://en.wikipedia.org/wiki/Oyster) found in the river."
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/fc932802-1311-4c0b-af5b-0ec5f21d9d94)
 
 # 1660 Buildings
 * Spreadsheet of buildings and population [here on Google Sheets](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing)
