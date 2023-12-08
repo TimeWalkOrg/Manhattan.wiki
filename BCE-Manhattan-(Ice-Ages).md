@@ -17,3 +17,11 @@ Actual glaciers in Greenland:
 ![5DE66931-04EC-4160-A324-41A5ED6861BB_1_105_c](https://github.com/TimeWalkOrg/Manhattan/assets/694013/bafb2b3a-f578-4e08-a193-5f3e4658aafc)
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/44df438c-267d-416d-95b9-096987bdd1fd)
+
+# Sea Levels
+* 12,000 years ago, the ocean level was about 70m lower than it is today
+* This would have exposed the continental shelf off New York (aka the "[New York Bight](https://en.wikipedia.org/wiki/New_York_Bight)")
+* Note that the Hudson river actually carved a canyon in that shelf that is still visible today underwater!
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/02d23a02-a381-4322-9599-321c42d50e79)
+
