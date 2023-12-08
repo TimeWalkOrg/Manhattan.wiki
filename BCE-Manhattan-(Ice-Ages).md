@@ -25,3 +25,8 @@ Actual glaciers in Greenland:
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/02d23a02-a381-4322-9599-321c42d50e79)
 
+* This canyon is visible in our 12K BC Level as well. Need to make it 3D and play with the water level
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/20215844-9859-48ae-9d8f-04b2184391f7)
+
+
