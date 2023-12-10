@@ -29,4 +29,5 @@ Actual glaciers in Greenland:
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/20215844-9859-48ae-9d8f-04b2184391f7)
 
-
+Front end calving:
+https://youtu.be/hC3VTgIPoGU?si=mDqMVrNDL7y7CEgE&t=84
