@@ -5,7 +5,7 @@ In 1776, New York harbor would have been filled with ships.  It was probably har
 - Buy or build **10 unique smaller boats** (rowboats, whaling boats)
 - Boat models need to have "**sails down**" version
 
-Helpful [ChatGPT Research here](https://chat.openai.com/share/3020aa5a-ed31-4ce8-96a9-7b9d4840628d here)
+Helpful [ChatGPT Research here](https://chat.openai.com/share/3020aa5a-ed31-4ce8-96a9-7b9d4840628d)
 
 ## Types of Ships
 Q: What kinds of ships would have been in the New York harbor in 1775?  Need specific types that I can go find 3D models for.
