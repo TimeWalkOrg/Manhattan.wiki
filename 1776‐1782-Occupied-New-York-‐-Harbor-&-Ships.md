@@ -1,7 +1,7 @@
 In 1776, New York harbor would have been filled with ships.  It was probably hard to see over the East River given all the masts.  And "rebel" prisoners were kept on prison ships floating in the Navy Yard basin from ~1776-1782.  We should...
 - **Build piers** along the East River shore of Manhattan (... how many?)
 - Buy or build at least **10 large ships** tied up at the piers (see below for ship types)
-- Types: 1 Dutch trading ship, 3 merchant ships, 2 Brigs, 3 Schooners, 1 Man-of-War, 1 Sloop
+- Types: 1 Dutch Fluyt (merchant ship), 2 british merchant ships, 2 Brigs, 3 Schooners, 1 Man-of-War, 1 Sloop
 - Buy or build **10 unique smaller boats** (rowboats, whaling boats)
 - Boat models need to have "**sails down**" version
 
