@@ -1,8 +1,8 @@
 In 1776, New York harbor would have been filled with ships.  It was probably hard to see over the East River given all the masts.  And "rebel" prisoners were kept on prison ships floating in the Navy Yard basin from ~1776-1782.  We should...
-- Build piers along the East River shore of Manhattan (... how many?)
-- Buy or build at least 10 large ships tied up at the piers (see below for ship types)
-- Buy or build 10 unique smaller boats (rowboats, whaling boats)
-- 
+- **Build piers** along the East River shore of Manhattan (... how many?)
+- Buy or build at least **10 large ships** tied up at the piers (see below for ship types)
+- Buy or build **10 unique smaller boats** (rowboats, whaling boats)
+- Boat models need to have "**sails down**" version
 
 ## Types of Ships
 Q: What kinds of ships would have been in the New York harbor in 1775?  Need specific types that I can go find 3D models for.
