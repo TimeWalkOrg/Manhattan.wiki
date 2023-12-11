@@ -3,6 +3,7 @@ In 1776, New York harbor would have been filled with ships.  It was probably har
 - Buy or build at least **10 large ships** tied up at the piers (see below for ship types)
 - Types: 1 Dutch Fluyt (merchant ship), 2 british merchant ships, 2 Brigs, 3 Schooners, 1 Man-of-War, 1 Sloop
 - Buy or build **10 unique smaller boats** (rowboats, whaling boats)
+- Make 2 aged/rotted versions of HMS Vanguard to use as prison ships in Navy Yard basin
 - Boat models need to have "**sails down**" version
 
 Helpful [ChatGPT Research here](https://chat.openai.com/share/3020aa5a-ed31-4ce8-96a9-7b9d4840628d)
