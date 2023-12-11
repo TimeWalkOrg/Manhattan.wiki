@@ -10,12 +10,12 @@ Full ChatGPT discussion here.
 ## Types of Ships
 Q: What kinds of ships would have been in the New York harbor in 1775?  Need specific types that I can go find 3D models for.
 A: 
-* **Schooner **(25%): A fast, small sailing ship with two or more masts, commonly used by privateers. Highly favored for coastal trade and privateering, likely a common sight.
-* **Brig **(20%): A two-masted sailing vessel with square rigging on both masts.  Popular for both commercial and naval use, versatile for various tasks.
+* **Schooner** (25%): A fast, small sailing ship with two or more masts, commonly used by privateers. Highly favored for coastal trade and privateering, likely a common sight.
+* **Brig** (20%): A two-masted sailing vessel with square rigging on both masts.  Popular for both commercial and naval use, versatile for various tasks.
 * **Merchant Ships** (20%): Various types, used for trade, often converted for wartime use. Vital for trade, a significant portion of the harbor traffic,.
-* **Sloop **(15%): A single-masted vessel, often used by the British Navy and privateers. Widely used by both the British Navy and privateers, especially for patrolling and fast transportation.
+* **Sloop** (15%): A single-masted vessel, often used by the British Navy and privateers. Widely used by both the British Navy and privateers, especially for patrolling and fast transportation.
 * **Man-of-War** (10%): Large, heavily armed naval ship. Representing the British Royal Navy's strength, but less in number due to their large size and specialized role.
-* **Frigate **(10%): A medium-sized warship, faster and lighter than a man-of-war. Important for wartime efforts, but not as numerous as smaller, more versatile ships.
+* **Frigate** (10%): A medium-sized warship, faster and lighter than a man-of-war. Important for wartime efforts, but not as numerous as smaller, more versatile ships.
 
 ## Nationality of Ships
 In 1776, the percentage of non-British ships in New York Harbor would have been relatively small due to the British naval blockade and the tensions leading up to the American Revolutionary War. Here's a rough estimation:
