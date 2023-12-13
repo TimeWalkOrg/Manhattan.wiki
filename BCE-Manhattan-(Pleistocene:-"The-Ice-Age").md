@@ -32,3 +32,6 @@ Actual glaciers in Greenland:
 
 Front end calving:
 https://youtu.be/hC3VTgIPoGU?si=mDqMVrNDL7y7CEgE&t=84
+
+Google Maps views of Antarctican glaciers/ice sheets: 
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/d530fba4-9333-4e73-bd6a-ee130844866f)
