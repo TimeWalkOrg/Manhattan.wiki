@@ -10,6 +10,7 @@ Estimates vary, but let's assume the thickness of the ice sheet over Manhattan a
 * "[The Ice That Made Manhattan](https://www.youtube.com/watch?v=k6lmrb-7yw8)" (Columbia University)
 * "[New York City in the Ice Age](https://www.youtube.com/watch?v=1qSvYgiiYug)"
 * Wikipedia on [Laurentide Ice Sheet](https://en.wikipedia.org/wiki/Laurentide_Ice_Sheet)
+* Great [video on the formation of Long Island](https://youtu.be/Rb-KnnXdzuo?si=Q5kw3kFqgYfzBeKl) by glaciers
 
 ## Reference Images
 
