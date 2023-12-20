@@ -7,3 +7,6 @@ Let's replace the model we now have (that I bought for $50 or so) of the Half Mo
 * Boat can be animated to change state (sailing beam reach/close hauled/broad reach/running, furling sails, lowering sails, anchoring, setting sail)
 * Boat can follow spline as in 1609 level
 * Add spline behaviors: furling, lowering sails, anchoring, anchored
+
+Longer-term
+* Improve the boat wake.  Looks like boring sea foam now.  No "V" behind the boat.
