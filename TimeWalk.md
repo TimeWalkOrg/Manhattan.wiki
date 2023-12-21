@@ -2,6 +2,7 @@ We'd like other cities/towns/countries to be able to assemble their own "TimeWal
 
 This framework would include:
 - Building metadata: Latitude/Longitude, Address, Year Built, Year Replaced, Owner names, 3D model location, etc.)
+- Procedural building placement: A PCG that places buildings where they belong, and uses placeholders where necessary
 - Time-traveling: allow user to go forward/backward in time (at adjustable rates).  Change sun/sky/moon accordingly.  Tides up/down.
 - Seasons: enable summer, spring, snow, fall colors, bare trees, etc.
 - Weather: allow rain, storms, snowstorms, high wind, solar eclipse (!)
