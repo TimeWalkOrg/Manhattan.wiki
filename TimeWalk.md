@@ -10,3 +10,4 @@ This framework would include:
 - Sounds: crickets/wolves at night, harbor sounds, seagulls, tavern noise, etc.
 - NPC animals: AIs to control and animate any creature-type
 - NPC people: AI-driven characters, with audio dialog
+- Level loading management: e.g. do we need to load a new Unreal "level" to go from 1660-1664, or just adjust a single level?
