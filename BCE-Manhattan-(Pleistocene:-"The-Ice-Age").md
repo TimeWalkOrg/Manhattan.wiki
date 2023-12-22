@@ -35,3 +35,8 @@ https://youtu.be/hC3VTgIPoGU?si=mDqMVrNDL7y7CEgE&t=84
 
 Google Maps views of Antarctican glaciers/ice sheets: 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/d530fba4-9333-4e73-bd6a-ee130844866f)
+
+Ice sheets flow around higher mountain ranges.  The Laurentide ice sheet was 600-900m high, so it was below most of the red areas in this image (i.e. flowed around them):
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/ead2726c-3377-414c-961e-4fec450617de)
+
+
