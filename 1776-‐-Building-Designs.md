@@ -1,4 +1,11 @@
-For references, see images on the page "[1776 - British-occupied New York](https://github.com/TimeWalkOrg/Manhattan/wiki/1776-%E2%80%90-British%E2%80%90occupied-New-York)".  Here are a few more references of existing New England buildings constructed prior to 1776:
+For references, see images on the page "[1776 - British-occupied New York](https://github.com/TimeWalkOrg/Manhattan/wiki/1776-%E2%80%90-British%E2%80%90occupied-New-York)".  
+
+* Quora: "[What did New York City look like in 1776 and during the American Revolution](https://www.quora.com/What-did-New-York-City-look-like-in-1776-and-during-the-American-Revolution-specifically-around-the-time-Alexander-Hamilton-lived-there)" (Awesome examples: some pasted in below)
+* King George III statue in Bowling Green ([notes and images from our Issues list](https://github.com/TimeWalkOrg/Manhattan/issues/76))
+* [Francis Xavier Haberman painting](https://fineartamerica.com/featured/1-occupied-new-york-1776-granger.html) of 1776 British troops arriving in New York
+* [Assassin's Creed III New York walkthrough](https://www.youtube.com/watch?v=7wdlOOSTVXE)
+
+Here are a few more references of existing New England buildings constructed prior to 1776:
 
 [William Pitt Tavern](https://maps.app.goo.gl/8n3j3ATkeP3VvxmR6) (Portsmouth, NH)
 
