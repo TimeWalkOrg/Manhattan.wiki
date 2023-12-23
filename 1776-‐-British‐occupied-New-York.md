@@ -12,19 +12,8 @@ At the start of the Revolutionary War, the British surrounded Manhattan and took
 - [The Bowling Green](https://www.boweryboyshistory.com/2015/03/ten-images-of-bowling-green-and-ten-facts-about-its-marvelous-history.html)
 - Fire: https://en.wikipedia.org/wiki/Great_Fire_of_New_York_(1776)
 
-## Building Design Examples
-- Assassin's Creed III has a detailed 1776 New York City ([full video tour here](https://www.youtube.com/watch?v=7wdlOOSTVXE))
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/18f94500-bc8d-4728-af80-6e605ecaf3bf)
-Note "occupied New York" details like: fire damage on left of Bowling Green, missing George III statue, actual bowling green.
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/ff4d4cab-f862-42e8-a0d7-8bea9b071be4)
-Looking west on Wall Street toward burned Trinity Church.  Federal Hall on right?
-
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/a21db10d-fdf1-45bc-8a34-a1ee5e5a886a)
-
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/eeffa968-7f52-4222-837b-dd5673b92e30)
-
-
+See [1776 - Building Designs](https://github.com/TimeWalkOrg/Manhattan/wiki/1776-%E2%80%90-Building-Designs) for building examples
 
 ## [Trinity Church](https://en.wikipedia.org/wiki/Trinity_Church_(Manhattan))
 - There were 3 incarnations of the famous Trinity Church (on Broadway at Wall Street).  In 1776, the "First" Trinity Church was still standing, but was burned in the Fire of 1776. 
