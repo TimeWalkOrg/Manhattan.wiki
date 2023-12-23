@@ -1,6 +1,19 @@
-For references, see images on the page "1776 - British-occupied New York".  Here are a few more references of existing New England buildings constructed prior to 1776:
+For references, see images on the page "[1776 - British-occupied New York](https://github.com/TimeWalkOrg/Manhattan/wiki/1776-%E2%80%90-British%E2%80%90occupied-New-York)".  Here are a few more references of existing New England buildings constructed prior to 1776:
 
 [William Pitt Tavern](https://maps.app.goo.gl/8n3j3ATkeP3VvxmR6) (Portsmouth, NH)
+
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/195708bc-281e-44db-9546-37a314d1f98a)
+
+[Strawberry Banke](https://en.wikipedia.org/wiki/Strawbery_Banke) buildings (Portsmouth, NH)
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/1ea39efc-88c9-428a-a9cc-f13049b99023)
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/a088422e-127a-4322-80d7-488ffdcf4193)
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/cd247ba0-1f64-44c7-afb5-d7e9d3a24f2c)
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/d3ba9514-fd06-4d11-83fa-4c7e6abaee66)
+
+
+
+
+
 
 
