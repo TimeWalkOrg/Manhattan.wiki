@@ -11,6 +11,10 @@ For references, see images on the page "[1776 - British-occupied New York](https
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/cd247ba0-1f64-44c7-afb5-d7e9d3a24f2c)
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/d3ba9514-fd06-4d11-83fa-4c7e6abaee66)
 
+A painting of the Bowling Green c.1776:
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/63f0ac1f-7945-4448-a4c5-14547e3e65de)
+
+
 
 
 
