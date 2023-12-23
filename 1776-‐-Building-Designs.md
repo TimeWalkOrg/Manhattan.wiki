@@ -5,6 +5,20 @@ For references, see images on the page "[1776 - British-occupied New York](https
 * [Francis Xavier Haberman painting](https://fineartamerica.com/featured/1-occupied-new-york-1776-granger.html) of 1776 British troops arriving in New York
 * [Assassin's Creed III New York walkthrough](https://www.youtube.com/watch?v=7wdlOOSTVXE)
 
+
+## Building Design Examples
+- Assassin's Creed III has a detailed 1776 New York City ([full video tour here](https://www.youtube.com/watch?v=7wdlOOSTVXE))
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/18f94500-bc8d-4728-af80-6e605ecaf3bf)
+Note "occupied New York" details like: fire damage on left of Bowling Green, missing George III statue, actual bowling green.
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/ff4d4cab-f862-42e8-a0d7-8bea9b071be4)
+Looking west on Wall Street toward burned Trinity Church.  Federal Hall on right?
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/a21db10d-fdf1-45bc-8a34-a1ee5e5a886a)
+
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/eeffa968-7f52-4222-837b-dd5673b92e30)
+
+
 Here are a few more references of existing New England buildings constructed prior to 1776:
 
 [William Pitt Tavern](https://maps.app.goo.gl/8n3j3ATkeP3VvxmR6) (Portsmouth, NH)
