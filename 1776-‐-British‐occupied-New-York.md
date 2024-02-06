@@ -73,6 +73,7 @@ Great Fire of 1776:
 
 ## 1776 City Hall ("Federal Hall")
 - [Wikipedia article](https://en.wikipedia.org/wiki/Federal_Hall)
+![image](https://digitalcollections.nypl.org/items/510d47db-92a4-a3d9-e040-e00a18064a99)
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/629b45b2-3b59-4db4-8db8-153d0681b087)
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/bc20e09b-8f15-4eca-af5e-a2a0ae7a69ab)
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/08881450-7e6a-4774-a74e-b6aa2770a596)
