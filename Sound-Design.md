@@ -1,11 +1,17 @@
 Design Philosophy:
 - Use WAV files
+- Walking sounds: tbd
 
 1609
-- td
+- Bird sounds
+- Stream sounds
+- Waves crashing
+- Animals?
 
 1664
-- tbd
+- Harbor (ships, dockworkers)
+- Tavern interiors
+- Windmill creaking?
 
 1776
-- tbd
+- Harbor (ships, dockworkers)
