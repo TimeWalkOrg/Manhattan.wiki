@@ -3,6 +3,7 @@ Synthesis and Sampling
    - Sampled from post-production audio databases like BBC Media and SoundSnap
    - Mixed and Edited in Ableton Live
    - Exported in WAV format
+
 Implementation
    - Footsteps - Made using Meta-sounds
    - Seasonal sounds - Change on keypress with audio concurrency 
