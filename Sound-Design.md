@@ -22,7 +22,8 @@ Implementation
 
 
 1609
- - **Footsteps**
+
+- **Footsteps**
       - Dirt
       - Wood
       - Mud
@@ -30,7 +31,7 @@ Implementation
       - Grass
       - Shallow Water
 
-   - **Seasonal Sounds**
+- **Seasonal Sounds**
       - Birds
       - Frogs
       - Cicadas 
@@ -38,16 +39,16 @@ Implementation
       - Wolves
       - Bugs 
 
-   - **Forest sounds** 
+- **Forest sounds** 
       - Waterfalls
       - Streams 
       - Lakes
       - Shoreline (waves crashing + seagulls)
       - Leaves rustling (in denser areas) 
 
-   - **Animals**
+- **Animals**
 
-   - **Lenape Community**
+- **Lenape Community**
      - Fire
 
 
