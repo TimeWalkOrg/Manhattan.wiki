@@ -38,7 +38,9 @@ A painting of the Bowling Green c.1776:
 
 
 ***
-[Plan of the City of New York 1776.pdf](https://github.com/TimeWalkOrg/Manhattan/files/15380976/Plan.of.the.City.of.New.York.1776.pdf)
+Plan of the City of New York (1776)
+![Plan of the City of New York](https://github.com/TimeWalkOrg/Manhattan/assets/160678867/9baaf250-4fd6-4128-a007-5073f678918f)
+
 The above is a detailed plan of Manhattan in 1776. If you zoom in, you can see that the shaded brown areas mark where buildings were, with several buildings seemingly connected with each other.
 
 Found some image sources that could give guidance on building design. I made sure the artist of each image was alive around 1776 to ensure the work was a primary source:
