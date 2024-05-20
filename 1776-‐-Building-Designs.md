@@ -41,4 +41,3 @@ A painting of the Bowling Green c.1776:
 
 
 
-
