@@ -37,7 +37,32 @@ A painting of the Bowling Green c.1776:
 
 
 
+***
+[Plan of the City of New York 1776.pdf](https://github.com/TimeWalkOrg/Manhattan/files/15380976/Plan.of.the.City.of.New.York.1776.pdf)
+The above is a detailed plan of Manhattan in 1776. If you zoom in, you can see that the shaded brown areas mark where buildings were, with several buildings seemingly connected with each other.
+
+Found some image sources that could give guidance on building design. I made sure the artist of each image was alive around 1776 to ensure the work was a primary source:
+
+1775 New York Harbor
+![NYC Harbor 1776](https://github.com/TimeWalkOrg/Manhattan/assets/160678867/189fcdfb-528a-45f3-ae50-13baaa850133)
 
 
+1765 painting depicting the view of Harlem from the Bronx
+![1765 View of Harlem from the Bronx](https://github.com/TimeWalkOrg/Manhattan/assets/160678867/3d1a77b3-93d3-4e35-b70b-08d7c0348996)
+
+
+1746 depiction of the wall street ferry house
+![1746 Depiction of Wall Street Ferry House](https://github.com/TimeWalkOrg/Manhattan/assets/160678867/c09ab7d8-0cd0-42df-baff-a70344af78fd)
+
+
+Primary source painting of the 1776 Battle of Long Island
+![1776 Painting of Battle of Long Island](https://github.com/TimeWalkOrg/Manhattan/assets/160678867/ba6df9a4-a633-4501-a374-aebbfa30182e)
+
+
+Painting capturing the ruined Trinity Church following fire of 1776
+![The ruins of Trinity Church following fire of 1776](https://github.com/TimeWalkOrg/Manhattan/assets/160678867/37048dad-8393-4eb5-886b-17cf13b9ec20)
+
+Dyckman Farmhouse (built 1784)
+![Dyckman Farmhouse](https://github.com/TimeWalkOrg/Manhattan/assets/160678867/e831d942-024b-471c-b6f3-1980be71121c)
 
 
