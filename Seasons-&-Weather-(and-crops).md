@@ -1,7 +1,7 @@
 TimeWalk enables time-travel by the minute ("<" and ">" keys) or by the month ("+" or "-" on the keypad).  Sunlight, weather, crops, and ground cover change accordingly.
 
 # Crops
-- There are 4 different crop-types available: barley, wheat, oat, and rye
+- There are 5 different crop-types available: corn, barley, wheat, oat, and rye
 - The UE Material Parameter Collection called "Crops_Season" includes a float Scalar Parameter called "Crop_Season" which can be changed to alter the appearance of the crops to any of 5 states:
   - 00 - invisible (plowed over) = 0.0 (Jan, Feb, Nov, Dec)
   - 01 - new, green = 0.25 (Mar, Apr)
