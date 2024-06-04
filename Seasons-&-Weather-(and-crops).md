@@ -1,4 +1,4 @@
-TimeWalk enables time-travel by the minute ("<" and ">" keys) or by the month ("+" or "-" on the keypad).  Sunlight, weather, crops, and ground cover change accordingly.
+TimeWalk enables time-travel by the minute ("<" and ">" keys) or by the month ("+" or "-" on the keypad).  Sunlight, weather, crops, and ground cover change accordingly.  These changes are controlled by the Unreal Engine blueprint "BP_DayNightCycle", which can be edited to change the timing of these events.
 
 # Crops
 - There are 5 different crop-types available: corn, barley, wheat, oat, and rye
