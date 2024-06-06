@@ -56,7 +56,9 @@ Implementation
 1664
 - Harbor (ships, dockworkers)
 - Tavern interiors
-- Windmill creaking?
+- Windmill creaking
+- Soldiers marching in Fort, gun practice
+- Marketplace
 
 1776
 - Harbor (ships, dockworkers)
