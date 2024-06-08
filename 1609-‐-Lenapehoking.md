@@ -26,6 +26,10 @@ References for Lenape buildings, objects, etc.:
 * http://ilyasmelansky.com/gg-lenape-village.html
 * https://welikia.org/download/scientific-data/
 
+Photos of Lenape wigwam reconstruction on “Historic Huguenot Street” near Nea Paltz NY:
+
+(To add)
+
 * [Duncan's spreadsheet](https://docs.google.com/spreadsheets/d/1uaQETNpdRJiGDwBuInRW4s8LVhDQO0uOa8Cl6-u-vl8/edit#gid=0)
 * [Werpoes repository](https://github.com/TimeWalkOrg/Werpoes) (modeling wigwams, etc.)
 
