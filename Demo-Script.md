@@ -34,10 +34,11 @@ WASD keys to move, E for Up, C for down, scroll mouse wheel to accelerate/decele
 * "H" for Help menu
 
 ### In the 1660 level, things to try:
+
 * Fly around the map:
-* visit "Wall" at north end of town,
-* fly south of the Battery and see the 4 British frigates sailing in to surround the city
-* visit the woods (location-based sound effects of wolves, birds, etc.)
+1. visit "Wall" at north end of town,
+1. fly south of the Battery and see the 4 British frigates sailing in to surround the city
+1. visit the woods (location-based sound effects of wolves, birds, etc.)
 * "L" key to toggle labels and "ghost" buildings (e.g. Brooklyn Bridge, Empire State Building)
 * "F" key to switch to 3rd person view (with a "colonist" avatar)
 Walk around the harbor in 1660 (visit Peter Stuyvesant standing by the shore watching the British ships approach)
