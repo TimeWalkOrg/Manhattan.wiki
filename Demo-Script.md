@@ -9,32 +9,31 @@
 * 1664: **fly by Fort Amsterdam**, visit windmill, past Bowling Green up Broadway to the Wall (market sounds at Bowling Green, birds in fields, country sounds)
 
 
-## Orientation email:
+***
 
-The TimeWalk "Manhattan" project recreates Manhattan through time. 
+# Orientation email
 
-The project recreates historically-accurate terrain, buildings, foliage, sounds, NPCs, weather, time of day, seasons, and events (animations)
+* The TimeWalk "Manhattan" project recreates Manhattan through time. 
+* The project recreates historically-accurate terrain, buildings, foliage, sounds, NPCs, weather, time of day, seasons, and events (animations)
 
-In the last 10 months, we built out these time periods:
- * 1609 (when Henry Hudson arrived)
- * 1664 (Dutch New Amsterdam on the eve of the British take-over)
- * 1776 ( Revolutionary war, Great Fire)
- * 12,000 BC (an aerial overview of the Laurentide Ice Sheet)
+In the last 10 months, we have out these 4 time periods:
+* 1609 (when Henry Hudson arrived)
+* 1664 (Dutch New Amsterdam on the eve of the British take-over)
+* 1776 ( Revolutionary war, Great Fire)
+* 12,000 BC (an aerial overview of the Laurentide Ice Sheet)
 
 See also my [TimeWalk overview video](https://www.youtube.com/watch?v=eAWy-lRI3u8) from last October.  I'll be updating it soon.
-
 Project is in UE 5.3 (haven't updating to 5.4 soon)
+* Open the project and press the Run button
 
-Open the project and press the Run button
-
-## Controls:
+### Controls:
 * Press "T" to see Time Travel destinations
 * Choose "1664 New Amsterdam" to start. 
 * Each level (time period) will take 10+ minutes to load (it has to build many local files the first time it loads)
 WASD keys to move, E for Up, C for down, scroll mouse wheel to accelerate/decelerate
 * "H" for Help menu
 
-In the 1660 level, things to try:
+### In the 1660 level, things to try:
 * Fly around the map:
 * visit "Wall" at north end of town,
 * fly south of the Battery and see the 4 British frigates sailing in to surround the city
@@ -47,7 +46,7 @@ Walk around the harbor in 1660 (visit Peter Stuyvesant standing by the shore wat
 * "M" to bring up reference maps, then </> to change maps.  Need to be up in the air to see these though!
 * "K" to see info on specific buildings (and eventually collect editorial notes from historians who visit TimeWalk)
 
-Performance Notes:
+### Performance Notes:
 * It's large (over 200GB), and requires a high-end gaming rig to run fast
 * It does run at 30 fps on my gaming rig (with 32GB RAM, i9 24 core 3.0GHz CPU, Nvidia 4090 card)
 * We haven't optimized the project for loading or performance (or size) yet.  Was planning to do that when we've completed the 1660 level (gardens, etc.)
