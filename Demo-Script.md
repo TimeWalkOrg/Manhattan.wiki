@@ -16,7 +16,7 @@
 * The TimeWalk "Manhattan" project recreates Manhattan through time. 
 * The project recreates historically-accurate terrain, buildings, foliage, sounds, NPCs, weather, time of day, seasons, and events (animations)
 
-In the last 10 months, we have out these 4 time periods:
+In the last 10 months, we have built out these 4 time periods:
 * 1609 (when Henry Hudson arrived)
 * 1664 (Dutch New Amsterdam on the eve of the British take-over)
 * 1776 ( Revolutionary war, Great Fire)
