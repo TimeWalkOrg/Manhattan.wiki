@@ -48,8 +48,8 @@ Walk around the harbor in 1660 (visit Peter Stuyvesant standing by the shore wat
 * "K" to see info on specific buildings (and eventually collect editorial notes from historians who visit TimeWalk)
 
 ### Performance Notes:
-* It's large (over 200GB), and requires a high-end gaming rig to run fast
-* It does run at 30 fps on my gaming rig (with 32GB RAM, i9 24 core 3.0GHz CPU, Nvidia 4090 card)
+* It's large (over 100GB), and requires a high-end gaming rig to run fast
+* It does run at 30 fps on my gaming rig (with 96GB RAM, i9 24 core 3.0GHz CPU, Nvidia 4090 card)
 * We haven't optimized the project for loading or performance (or size) yet.  Was planning to do that when we've completed the 1660 level (gardens, etc.)
 * Haven't done a build for any VR headset lately.  Did have earlier version of 1660 level running on my Meta Quest 3 (at low frame rate)
 * Can't build an exe currently.  Fixing that in the next week.  Just run in the editor to check things out.  You can keep up with our bug fixes by pulling the latest copy of "main"
