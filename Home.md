@@ -49,6 +49,7 @@ This framework would include:
 * [The Buildings of Manhattan](https://mangomap.com/mango-chris/maps/11955/The-Buildings-of-Manhattan#zoom=16&lat=40.734186&lng=-74.002329&layergroups=Mango%20Chris%3Aca4161e0-0ad6-11e3-8de5-12313d220285,Mango%20Chris%3A0692875c-0ada-11e3-a526-12313d220285&bck=bingmap&permalink=true)
 * [1874 Water Map by Egbert L. Viele](https://www.nypl.org/events/exhibitions/galleries/new-york-city/item/11316#:~:text=The%20map%20took%20more%20than,built%20on%20preexisting%20underground%20waterways.)
 * [1660 New Amsterdam details spreadsheet](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing)
+* [History 101 - New York City](https://www.history101.nyc/history-of-new-york-city-1600s)
 
 1609:
 <img width="1554" alt="1609 Manhattan Annotated" src="https://github.com/TimeWalkOrg/Manhattan/assets/694013/eb62a202-d149-40c8-aa3a-a4c73ac403dc">
