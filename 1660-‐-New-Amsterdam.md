@@ -21,6 +21,10 @@ Check the following sources
 
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/23dc9615-89f1-41cb-bb06-41c819f1e69e)
 
+Stuyvesant:
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/ded8a04c-1727-4504-bdf2-427541d82572)
+
+
 1624 engraving:
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/75b566fa-f28f-4874-b1c6-321958d11a8d)
 
