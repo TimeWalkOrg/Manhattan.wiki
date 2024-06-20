@@ -1,3 +1,7 @@
+"Don't Shoot, Director General"
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/f7c30158-437a-4130-bb67-597f5707b43c)
+
+
 ### Text excerpt
 A letter to the Directors of the Dutch West India Company explaining their September 1664 surrender to the British.
 
