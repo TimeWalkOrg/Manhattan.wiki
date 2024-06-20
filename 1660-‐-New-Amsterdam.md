@@ -24,6 +24,8 @@ Check the following sources
 Stuyvesant:
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/ded8a04c-1727-4504-bdf2-427541d82572)
 
+![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/968c4ba6-8b70-436e-b56c-15cfb5ebed9e)
+
 
 1624 engraving:
 ![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/75b566fa-f28f-4874-b1c6-321958d11a8d)
