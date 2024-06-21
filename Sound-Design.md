@@ -37,19 +37,19 @@ stream_Attenuation
 waterfall_Attenuation
 
 - **Footsteps**
-      - _Dirt_
+      - **Dirt**
 Dirtfoot (20)
-      - _Wood_
+      - **Wood**
 Woodfoot (13)
-      - _Mud_
+      - **Mud**
 Dirtfoot (10)
 Mudfoot (10)
-      - _Cliffs (gravel)_
+      - **Cliffs (gravel)**
 Gravelfoot (9)
 Dirtfoot (10)
-      - _Grass_
+      - **Grass**
 Grassfoot(20)
-      - _Shallow Water_
+      - **Shallow Water**
 Waterfoot (20)
 
 - **Physical Materials**
@@ -64,15 +64,6 @@ RockPM
 WaterPM
 
 - **Seasonal Sounds**
-
-spring_1_timewalk
-spring_2_timewalk
-summer_1_timewalk
-summer_2_timewalk
-winter_1_timewalk
-winter_2_timewalk
-autumn_1_timewalk
-autumn_2_timewalk
 
 spring_1_timewalk_Cue
 spring_2_timewalk_Cue
@@ -94,35 +85,35 @@ Samples include:
 1609
 
 - **Forest sounds** 
-      - Waterfalls
+      - **Waterfalls**
 waterfall_cue(5)
-      - Streams 
+      - **Streams** 
 stream2cue(37)
 SplineAudio2_BP(14)
-      - Lakes
+      - **Lakes**
 smallLakes_Cue(5)
-      - Shoreline (waves crashing + seagulls)
+      - **Shoreline** 
 Seagulls_and_Waves_cue(2)
 SplineAudio2_BP(3)
-      - Leaves rustling (in denser areas) 
+      - **Wind and Leaves **
 forestWind_Cue(9)
 
 - **Animals** (Change in season)
-      - Birds
+      - **Birds**
 birdsChirping_Cue(9)
 More in Season Sounds
-      -Frogs
+      -**Frogs**
 frogs_Cue
 More in Season Sounds
-      -Bugs
+      -**Bugs**
 Crickets_and_Cicadas_cue(2)
 bugs+slightWind_Cue(2)
 More in Season Sounds
-      -Wolves
+      -**Wolves**
 More in Season Sounds
 
 - **Lenape Community**
-      - Fire
+      - **Fire**
 small_fire_Cue(2)
 
 
