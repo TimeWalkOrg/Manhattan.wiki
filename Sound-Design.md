@@ -20,18 +20,70 @@ Implementation
         spline. It also has a feature specifically for rivers, where you can change the pitch and volume steadily along the spline, to get the 
         affect that you are upstream or downstream of the river. 
 
+Itemized audio asset list:
 
-1609
+- **Attenuations**
+
+coast_Attenuation
+coastline_Attenuation
+Dock_Attenuation
+dockRiver_Attenuation
+fire_Attenuation
+forestsound_Attenuation
+gullandwaves_Attenuation
+seasons_Attenuation
+spline_Attenuation
+stream_Attenuation
+waterfall_Attenuation
 
 - **Footsteps**
       - Dirt
+Dirtfoot (20)
       - Wood
+Woodfoot (13)
       - Mud
+Dirtfoot (10)
+Mudfoot (10)
       - Cliffs (gravel)
+Gravelfoot (9)
+Dirtfoot (10)
       - Grass
+Grassfoot(20)
       - Shallow Water
+Waterfoot (20)
+
+- **Physical Materials**
+
+GrassPM
+DirtPM
+MossPM
+CliffsPM
+MudPM
+WoodPM
+RockPM
+WaterPM
 
 - **Seasonal Sounds**
+
+spring_1_timewalk
+spring_2_timewalk
+summer_1_timewalk
+summer_2_timewalk
+winter_1_timewalk
+winter_2_timewalk
+autumn_1_timewalk
+autumn_2_timewalk
+
+spring_1_timewalk_Cue
+spring_2_timewalk_Cue
+summer_1_timewalk_Cue
+summer_2_timewalk_Cue
+winter_1_timewalk_Cue
+winter_2_timewalk_Cue
+autumn_1_timewalk_Cue
+autumn_2_timewalk_Cue
+
+Samples include: 
       - Birds
       - Frogs
       - Cicadas 
@@ -39,17 +91,39 @@ Implementation
       - Wolves
       - Bugs 
 
+1609
+
 - **Forest sounds** 
       - Waterfalls
+waterfall_cue(5)
       - Streams 
+stream2cue(37)
+SplineAudio2_BP(14)
       - Lakes
+smallLakes_Cue(5)
       - Shoreline (waves crashing + seagulls)
+Seagulls_and_Waves_cue(2)
+SplineAudio2_BP(3)
       - Leaves rustling (in denser areas) 
+forestWind_Cue(9)
 
-- **Animals**
+- **Animals** (Change in season)
+      - Birds
+birdsChirping_Cue(9)
+More in Season Sounds
+      -Frogs
+frogs_Cue
+More in Season Sounds
+      -Bugs
+Crickets_and_Cicadas_cue(2)
+bugs+slightWind_Cue(2)
+More in Season Sounds
+      -Wolves
+More in Season Sounds
 
 - **Lenape Community**
       - Fire
+small_fire_Cue(2)
 
 
 
