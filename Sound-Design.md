@@ -95,7 +95,7 @@ smallLakes_Cue(5)
       - **Shoreline** 
 Seagulls_and_Waves_cue(2)
 SplineAudio2_BP(3)
-      - **Wind and Leaves **
+      - **Wind and Leaves**
 forestWind_Cue(9)
 
 - **Animals** (Change in season)
