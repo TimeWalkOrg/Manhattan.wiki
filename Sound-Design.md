@@ -37,19 +37,19 @@ stream_Attenuation
 waterfall_Attenuation
 
 - **Footsteps**
-      - Dirt
+      - _Dirt_
 Dirtfoot (20)
-      - Wood
+      - _Wood_
 Woodfoot (13)
-      - Mud
+      - _Mud_
 Dirtfoot (10)
 Mudfoot (10)
-      - Cliffs (gravel)
+      - _Cliffs (gravel)_
 Gravelfoot (9)
 Dirtfoot (10)
-      - Grass
+      - _Grass_
 Grassfoot(20)
-      - Shallow Water
+      - _Shallow Water_
 Waterfoot (20)
 
 - **Physical Materials**
