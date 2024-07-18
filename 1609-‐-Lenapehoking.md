@@ -33,7 +33,7 @@ Photos of Lenape wigwam reconstruction on “Historic Huguenot Street” near Ne
 * [Duncan's spreadsheet](https://docs.google.com/spreadsheets/d/1uaQETNpdRJiGDwBuInRW4s8LVhDQO0uOa8Cl6-u-vl8/edit#gid=0)
 * [Werpoes repository](https://github.com/TimeWalkOrg/Werpoes) (modeling wigwams, etc.)
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/70d63aa8-ba82-44e7-beaf-3d3421e837e8)
+![image](Manhattan.wiki/images/70d63aa8-ba82-44e7-beaf-3d3421e837e8)
 
 # Shell Mounds (Middens)
 * per "[The Big Oyster](https://www.amazon.com/Big-Oyster-History-Half-Shell/dp/0345476395)" book and [historical records](https://www.atlasobscura.com/articles/the-voluminous-shell-heaps-hidden-in-plain-sight-all-over-nyc). 

@@ -7,5 +7,5 @@ Dutch brickmakers emigrated to New Netherland, where they built kilns for firing
 
 Most of the surviving "Dutch Colonial" houses in New York do not in fact follow Dutch architectural practices, but there are seven in [Albany County](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Albany_County,_New_York) that do. The houses have a wood frame with brick walls as a decorative shell. They each have two [parapet](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Parapet) gables edged with "mouse toothing" ornamental brickwork. All the Dutch brick buildings used iron wall anchors spread across several bricks to tie the brick shell to the wooden frame of the house. Sometimes the anchor gives the date of construction. The brickwork of the houses incorporated various designs including spear shapes and a form like a [fleur-de-lis](https://en.wikipedia.org/api/rest_v1/page/mobile-html/Fleur-de-lis).”
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/ca828110-15f1-4424-8308-9d682bab4b1a)
+![image](Manhattan.wiki/images/ca828110-15f1-4424-8308-9d682bab4b1a)
 

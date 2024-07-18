@@ -9,7 +9,7 @@ TimeWalk enables time-travel by the minute ("<" and ">" keys) or by the month ("
   - 03 - full grown, brown = 0.75 (Jun, Jul)
   - 04 - cut,  brown = 1.0 (Aug, Sep, Oct)
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/9044252c-1fbf-448a-9414-60b38355d862)
+![image](Manhattan.wiki/images/9044252c-1fbf-448a-9414-60b38355d862)
 
 # Weather
 - As of June 2024, only "snow" is available as a weather type.  Snow shows up automatically in the months October - March.

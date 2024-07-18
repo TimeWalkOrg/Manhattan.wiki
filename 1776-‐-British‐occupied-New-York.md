@@ -20,41 +20,41 @@ See [1776 - Building Designs](https://github.com/TimeWalkOrg/Manhattan/wiki/1776
 - The First (1698-1776) Trinity Church on right.  Note that it faces west (toward the Hudson River), unlike later incarnations.
 - Source: https://www.savingny.com/appendix24.html
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/6b83668f-4025-4b00-9bb8-089286b0ac2d)
+![image](Manhattan.wiki/images/6b83668f-4025-4b00-9bb8-089286b0ac2d)
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/997b49dd-727e-4a83-aa44-fd4594135832)
+![image](Manhattan.wiki/images/997b49dd-727e-4a83-aa44-fd4594135832)
 
 Note original Trinity Church on left, prominent British flag above "Fort George" (formerly Fort Amsterdam)
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/2f4378e5-c568-476c-b2ca-fd7a2619228a)
+![image](Manhattan.wiki/images/2f4378e5-c568-476c-b2ca-fd7a2619228a)
 
 ## Building Images
 
 No 2 Broadway:
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/38c3feae-a88a-4213-81ac-f6bb7b8ba311)
+![image](Manhattan.wiki/images/38c3feae-a88a-4213-81ac-f6bb7b8ba311)
 
 Shoreline:
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/146854e6-6069-4483-a69a-0af6f245c39f)
+![image](Manhattan.wiki/images/146854e6-6069-4483-a69a-0af6f245c39f)
 
 British Invade New York 1776 ([etching](https://www.invaluable.com/auction-lot/revolutionary-war-habermann-francois-xavier-1721--468-c-a16465eb9e)):
 
-![H0587-L306893276_original](https://github.com/TimeWalkOrg/Manhattan/assets/694013/ebfb1929-be77-45ad-9f6d-2c729d5d485b)
+![H0587-L306893276_original](Manhattan.wiki/images/ebfb1929-be77-45ad-9f6d-2c729d5d485b)
 
 [Federal Hall](https://en.wikipedia.org/wiki/Federal_Hall?wprov=sfti1) (on Wall Street):
 
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/cdefc96c-34ab-4b25-b37c-113841901117)
+![image](Manhattan.wiki/images/cdefc96c-34ab-4b25-b37c-113841901117)
 
 Scenes from HBO series “John Adams”:
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/c898c753-9524-4bf1-8446-223a08013212)
+![image](Manhattan.wiki/images/c898c753-9524-4bf1-8446-223a08013212)
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/22d2ab41-ff7b-48b4-a42c-9f39fb0802f3)
+![image](Manhattan.wiki/images/22d2ab41-ff7b-48b4-a42c-9f39fb0802f3)
 
 
 Great Fire of 1776:
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/aff43e50-6fcc-4c9b-9d91-db96a8da4714)
+![image](Manhattan.wiki/images/aff43e50-6fcc-4c9b-9d91-db96a8da4714)
 
 - Animated [progression of the fire](https://vimeo.com/421202770?from=outro-embed)
 
@@ -69,15 +69,15 @@ Great Fire of 1776:
   - [Remnants of the statue](https://untappedcities.com/2019/07/03/find-the-remnants-of-king-george-iiis-statue-toppled-in-bowling-green-in-1776/)
   - [Research on the statue](https://blogs.scientificamerican.com/anthropology-in-practice/the-history-behind-the-king-george-iii-statue-meme/#:~:text=The%20statue%20of%20King%20George,the%20Stamp%20Act%20in%201766.)
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/3e7936ad-b0fd-4b41-b022-7bbe0e89d585)
+![image](Manhattan.wiki/images/3e7936ad-b0fd-4b41-b022-7bbe0e89d585)
 
 ## 1776 City Hall ("Federal Hall")
 - [Wikipedia article](https://en.wikipedia.org/wiki/Federal_Hall)
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/16b1d7a9-0613-4160-a325-67d36ee41529)
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/629b45b2-3b59-4db4-8db8-153d0681b087)
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/bc20e09b-8f15-4eca-af5e-a2a0ae7a69ab)
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/08881450-7e6a-4774-a74e-b6aa2770a596)
+![image](Manhattan.wiki/images/16b1d7a9-0613-4160-a325-67d36ee41529)
+![image](Manhattan.wiki/images/629b45b2-3b59-4db4-8db8-153d0681b087)
+![image](Manhattan.wiki/images/bc20e09b-8f15-4eca-af5e-a2a0ae7a69ab)
+![image](Manhattan.wiki/images/08881450-7e6a-4774-a74e-b6aa2770a596)
 
 
 

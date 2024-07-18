@@ -1,5 +1,5 @@
 "Don't Shoot, Director General"
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/f7c30158-437a-4130-bb67-597f5707b43c)
+![image](Manhattan.wiki/images/f7c30158-437a-4130-bb67-597f5707b43c)
 
 
 ### Text excerpt
@@ -52,11 +52,11 @@ The exact day when the frigates surrounded New Amsterdam is not given in this ac
 
 Excerpts from Stokes' "The Iconography of Manhattan Island".  For any date ranges listed, the 2nd date is the "actual" Gregorian date that maps to our own calendars:
 
-![E186C9D3-75AF-482C-B243-73F1BAB11C6D_1_105_c](https://github.com/TimeWalkOrg/Manhattan/assets/694013/1611731a-30d0-4490-9d66-9291719a6e33)
+![E186C9D3-75AF-482C-B243-73F1BAB11C6D_1_105_c](Manhattan.wiki/images/1611731a-30d0-4490-9d66-9291719a6e33)
 
-![14366312-46C8-4AC0-B4B7-B587152CA67F_1_105_c](https://github.com/TimeWalkOrg/Manhattan/assets/694013/ae41cc6d-d8c7-4616-8e1e-4696bc893b87)
+![14366312-46C8-4AC0-B4B7-B587152CA67F_1_105_c](Manhattan.wiki/images/ae41cc6d-d8c7-4616-8e1e-4696bc893b87)
 
-![D13938E4-4C0F-45F6-8447-03E96EF7E36C_1_105_c](https://github.com/TimeWalkOrg/Manhattan/assets/694013/f0caed5e-f6fb-48b0-ae3d-6a156e3efcc4)
+![D13938E4-4C0F-45F6-8447-03E96EF7E36C_1_105_c](Manhattan.wiki/images/f0caed5e-f6fb-48b0-ae3d-6a156e3efcc4)
 
 
 
