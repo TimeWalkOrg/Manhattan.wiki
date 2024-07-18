@@ -52,7 +52,7 @@ This framework would include:
 * [History 101 - New York City](https://www.history101.nyc/history-of-new-york-city-1600s)
 
 1609:
-<img width="1554" alt="1609 Manhattan Annotated" src="images//eb62a202-d149-40c8-aa3a-a4c73ac403dc">
+<img width="1554" alt="1609 Manhattan Annotated" src="images/eb62a202-d149-40c8-aa3a-a4c73ac403dc">
 
 
 1660:
