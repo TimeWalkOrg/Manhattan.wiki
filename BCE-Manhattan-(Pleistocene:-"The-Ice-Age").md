@@ -15,28 +15,28 @@ Estimates vary, but let's assume the thickness of the ice sheet over Manhattan a
 ## Reference Images
 
 Actual glaciers in Greenland:
-![5DE66931-04EC-4160-A324-41A5ED6861BB_1_105_c](https://github.com/TimeWalkOrg/Manhattan/assets/694013/bafb2b3a-f578-4e08-a193-5f3e4658aafc)
+![5DE66931-04EC-4160-A324-41A5ED6861BB_1_105_c](images/bafb2b3a-f578-4e08-a193-5f3e4658aafc)
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/44df438c-267d-416d-95b9-096987bdd1fd)
+![image](images/44df438c-267d-416d-95b9-096987bdd1fd)
 
 # Sea Levels
 * 12,000 years ago, the ocean level was about 70m lower than it is today
 * This would have exposed the continental shelf off New York (aka the "[New York Bight](https://en.wikipedia.org/wiki/New_York_Bight)")
 * Note that the Hudson river actually carved a canyon in that shelf that is still visible today underwater!
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/02d23a02-a381-4322-9599-321c42d50e79)
+![image](images/02d23a02-a381-4322-9599-321c42d50e79)
 
 * This canyon is visible in our 12K BC Level as well. Need to make it 3D and play with the water level
 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/20215844-9859-48ae-9d8f-04b2184391f7)
+![image](images/20215844-9859-48ae-9d8f-04b2184391f7)
 
 Front end calving:
 https://youtu.be/hC3VTgIPoGU?si=mDqMVrNDL7y7CEgE&t=84
 
 Google Maps views of Antarctican glaciers/ice sheets: 
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/d530fba4-9333-4e73-bd6a-ee130844866f)
+![image](images/d530fba4-9333-4e73-bd6a-ee130844866f)
 
 Ice sheets flow around higher mountain ranges.  The Laurentide ice sheet was 600-900m high, so it was below most of the red areas in this image (i.e. flowed around them):
-![image](https://github.com/TimeWalkOrg/Manhattan/assets/694013/ead2726c-3377-414c-961e-4fec450617de)
+![image](images/ead2726c-3377-414c-961e-4fec450617de)
 
 
