@@ -52,12 +52,12 @@ This framework would include:
 * [History 101 - New York City](https://www.history101.nyc/history-of-new-york-city-1600s)
 
 1609:
-<img width="1554" alt="1609 Manhattan Annotated" src="https://github.com/TimeWalkOrg/Manhattan/assets/694013/eb62a202-d149-40c8-aa3a-a4c73ac403dc">
+<img width="1554" alt="1609 Manhattan Annotated" src="images//eb62a202-d149-40c8-aa3a-a4c73ac403dc">
 
 
 1660:
-![1660 - Castello Plan Stokes-Adams (3267x2401)](Manhattan.wiki/images/a2fba0b1-02af-46f8-974c-5bfc7c75efd8)
+![1660 - Castello Plan Stokes-Adams (3267x2401)](images/a2fba0b1-02af-46f8-974c-5bfc7c75efd8)
 
 
 2023:
-![image](Manhattan.wiki/images/3f94009c-5750-41f9-ba0f-f63ce0fe1cfa)
+![image](images/3f94009c-5750-41f9-ba0f-f63ce0fe1cfa)
