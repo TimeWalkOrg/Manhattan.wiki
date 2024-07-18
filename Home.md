@@ -53,7 +53,11 @@ This framework would include:
 
 1609:
 <img width="1554" alt="1609 Manhattan Annotated" src="images/eb62a202-d149-40c8-aa3a-a4c73ac403dc">
+<<<<<<< HEAD
 
+=======
+![1609 Manhattan Annotated](images/eb62a202-d149-40c8-aa3a-a4c73ac403dc)
+>>>>>>> 2fd844801686841fe1b764ae21ea71fd3eec661b
 
 1660:
 ![1660 - Castello Plan Stokes-Adams (3267x2401)](images/a2fba0b1-02af-46f8-974c-5bfc7c75efd8)
