@@ -61,4 +61,3 @@ This framework would include:
 
 2023:
 ![image](images/3f94009c-5750-41f9-ba0f-f63ce0fe1cfa)
-![image](images/3f94009c-5750-41f9-ba0f-f63ce0fe1cfa)
