@@ -6,7 +6,8 @@ For the 1776 level, we’d like to create a hyper-realistic Metahuman character 
 ![image](https://github.com/user-attachments/assets/5596ceb5-c48f-4036-9475-0e77393d88e1)
 (Midjourney)
 
-
+![image](https://github.com/user-attachments/assets/34661ddf-8e9b-47c7-a791-9d73a6df3efe)
+(1806 Trumbull painting: Hamilton at age 51)
 
 
 Sources:
