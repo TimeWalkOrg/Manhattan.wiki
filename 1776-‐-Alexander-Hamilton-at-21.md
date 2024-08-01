@@ -17,6 +17,7 @@ Sources:
 - [Hearts of Oak militia unit](https://en.wikipedia.org/wiki/Hearts_of_Oak_(New_York_militia)?wprov=sfti1)
 - [Uniforms of NY Artillery](http://www.srcalifornia.com/uniforms/p17.htm)
 
+![image](https://github.com/user-attachments/assets/08a8a532-dce3-457e-b647-9d4c1e15dc5e)
 
 
 Excerpt from [“What did he look like?”](https://www.royaltynowstudios.com/blog/alexanderhamilton)
