@@ -3,3 +3,12 @@ For the 1776 level, we’d like to create a hyper-realistic Metahuman character 
 Sources:
 - [Alexander Hamilton Wikipedia](https://en.wikipedia.org/wiki/Alexander_Hamilton?wprov=sfti1#)
 - [“What did he look like?”](https://www.royaltynowstudios.com/blog/alexanderhamilton)
+
+
+“ Let’s start with what we know, based on the description of a close personal friend, William Sullivan:
+
+He was short, about 5’7”, and thin. But he had a really strong and dignified presence that made him seem larger than life. While normally looking a bit serious, he had the kind of face that could easily break out into a smile - I love that the life portraits of Hamilton show these smile lines. Sullivan says he had a light complexion, with rosy cheeks, and an “uncommonly handsome face.”
+
+His Grandson, Allan Hamilton, noted that His blue eyes were deep set above a strong Roman nose, and he had good bone structure, with a strong chin and jaw. 
+
+He also had reddish brown hair that he often wore powdered.”
