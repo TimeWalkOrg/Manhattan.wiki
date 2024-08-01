@@ -14,9 +14,12 @@ For the 1776 level, we’d like to create a hyper-realistic Metahuman character 
 
 Sources:
 - [Alexander Hamilton Wikipedia](https://en.wikipedia.org/wiki/Alexander_Hamilton?wprov=sfti1#)
-- [“What did he look like?”](https://www.royaltynowstudios.com/blog/alexanderhamilton)
 - [Hearts of Oak militia unit](https://en.wikipedia.org/wiki/Hearts_of_Oak_(New_York_militia)?wprov=sfti1)
+- [Uniforms of NY Artillery](http://www.srcalifornia.com/uniforms/p17.htm)
 
+
+
+Excerpt from [“What did he look like?”](https://www.royaltynowstudios.com/blog/alexanderhamilton)
 
 “ Let’s start with what we know, based on the description of a close personal friend, William Sullivan:
 
