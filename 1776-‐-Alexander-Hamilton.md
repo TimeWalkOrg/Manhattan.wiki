@@ -1,5 +1,14 @@
 For the 1776 level, we’d like to create a hyper-realistic Metahuman character of Alexander Hamilton at age 20 (his birthdate is uncertain so he was 19-21 in 1776). 
 
+![image](https://github.com/user-attachments/assets/d135bb71-aeb1-4460-8695-ee07c7a313fd)
+(Midjourney)
+
+![image](https://github.com/user-attachments/assets/5596ceb5-c48f-4036-9475-0e77393d88e1)
+(Midjourney)
+
+
+
+
 Sources:
 - [Alexander Hamilton Wikipedia](https://en.wikipedia.org/wiki/Alexander_Hamilton?wprov=sfti1#)
 - [“What did he look like?”](https://www.royaltynowstudios.com/blog/alexanderhamilton)
