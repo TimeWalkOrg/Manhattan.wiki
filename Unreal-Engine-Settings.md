@@ -4,6 +4,12 @@ The current project requires Unreal Engine 5.3 running on a high-end Windows PC.
 - When merging one branch into another (e.g. Dario into ted), you may see "Conflicts", which means that an actor or object was edited in both branches and Github needs to know which one is "real".  You'll need to "resolve conflicts" for that file and decide which branch to trust.
 - All you see is the path to the file name of the ".uasset", which is hard to interpret.  Try opening the project in UE, then go to the menu "Tools/View Changes" and search for the uasset string.  That might tell you what it is/was.  I tried asking about this on [Unreal forums here](https://forums.unrealengine.com/t/how-can-i-find-a-specific-uasset-in-the-editor-by-filename/1319950).
 
+## Pixel Streaming (Arcware)
+- So that users with less powerful devices (tablets, laptops) can play with TimeWalk, we need to be able to "pixel stream" the game from a server.
+- We have tested Arcware and have an account there
+- You'll need to install the pixelstreaming plugin (in Unreal) and tweak some settings, then build an executable, then upload that to Arcware
+- Setup procedure starts here: https://platform.arcware.cloud/tutorials/plugin
+
 ## Movie Render Queue Settings
 Make the following changes in each level you want to render (i.e. repeat the process each time you load 1609, 1660, etc.):
 1. Enable **Streaming** (under World Settings/World Partition Setup).  This will load only the landscape tiles that are in view at any time.
