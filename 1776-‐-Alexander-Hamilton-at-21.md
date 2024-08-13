@@ -14,6 +14,7 @@ For the 1776 level, we’d like to create a hyper-realistic Metahuman character 
 
 Sources:
 - [Alexander Hamilton Wikipedia](https://en.wikipedia.org/wiki/Alexander_Hamilton?wprov=sfti1#)
+- [Smithsonian piece](https://www.smithsonianmag.com/history/hamilton-takes-command-74722445/)
 - [Hearts of Oak militia unit](https://en.wikipedia.org/wiki/Hearts_of_Oak_(New_York_militia)?wprov=sfti1)
 - [Uniforms of NY Artillery](http://www.srcalifornia.com/uniforms/p17.htm)
 
