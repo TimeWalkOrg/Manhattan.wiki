@@ -1,4 +1,4 @@
-TimeWalk depends on the contribution of historians, 3D artists, animators, and sound designers. It needs to be easy to edit, but editing Unreal Engine is still complex. If you spot an error, start by logging a GitHub Issue. For minor alterations, follow the steps below to edit a project copy in your own GitHub branch, then issue a “pull request” for the team to review and merge your changes into the main project.
+TimeWalk depends on the contribution of historians, 3D artists, animators, and sound designers. It needs to be easy to edit, but editing Unreal Engine is still complex. If you spot an error, start by logging a GitHub Issue. For minor alterations, follow the steps below to edit a project copy in your own GitHub branch, then issue a “pull request” for the team to review and merge your changes into the main project. [Github tutorial](https://www.freecodecamp.org/news/host-your-first-project-on-github/). 
 
 ## Map Alignment
 - Correct object positioning is crucial. There are unique blueprints for each of the overlay maps.  They are named "geo_1609_Blueprint", "geo_1660_Blueprint", etc.  
