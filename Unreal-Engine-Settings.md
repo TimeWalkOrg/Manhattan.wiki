@@ -44,3 +44,16 @@ Was able to run a VR session using a Meta Quest 3 tethered to a high-end PC (via
 ![image](images/cb99ea32-ec22-4765-b28b-5a84af0a6dec)
 
 - Other changes (tbd from vr-test)...
+
+## Crashing on Launch of Project in UE?
+If the project crashes on loading in UE (often with a message like "Assertion failed: UniformBufferStruct [File:D:\build++UE5\Sync\Engine\Source\Runtime\Engine\Classes\Materials\MaterialParameterCollection.h] [Line: 172]"), try the following:
+- Close UE
+- Open the project folder and delete these folders:
+  - Saved
+  - Intermediate
+  - DerivedDataCache
+- Then open the Engine folder where your UE installation resides
+  - In my case this is "xxx"
+  - Delete the xxx folder
+
+Now try re-opening the TimeWalkManhattan.uproject again.  Will take longer to load, but should not crash.
