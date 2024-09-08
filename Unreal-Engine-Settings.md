@@ -56,3 +56,4 @@ If the project crashes on loading in UE (often with a message like "Assertion fa
   - and delete the "DerivedDataCache" folder there (if there isn't one, don't worry).
 
 Now try re-opening the TimeWalkManhattan.uproject again.  Will take longer to load, but should not crash.
+- But if it DOES crash on opening, try deleting those 3 files AGAIN and opening AGAIN and it should work. Go figure...
