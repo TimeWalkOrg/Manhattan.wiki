@@ -52,8 +52,7 @@ If the project crashes on loading in UE (often with a message like "Assertion fa
   - Saved
   - Intermediate
   - DerivedDataCache
-- Then open the Engine folder where your UE installation resides
-  - In my case this is "xxx"
-  - Delete the xxx folder
+- Then look in the Engine folder inside where UE5.4 (or whatever is latest install) is stored (on my system it's "C:\Program Files\Epic Games\UE_5.4\Engine")
+  - and delete the "DerivedDataCache" folder there (if there isn't one, don't worry).
 
 Now try re-opening the TimeWalkManhattan.uproject again.  Will take longer to load, but should not crash.
