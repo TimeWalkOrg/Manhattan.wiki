@@ -30,3 +30,6 @@ He was short, about 5’7”, and thin. But he had a really strong and dignified
 His Grandson, Allan Hamilton, noted that His blue eyes were deep set above a strong Roman nose, and he had good bone structure, with a strong chin and jaw. 
 
 He also had reddish brown hair that he often wore powdered.”
+
+
+![image](https://github.com/user-attachments/assets/cb441b08-1803-49a9-9c7f-887ccc12660f)
