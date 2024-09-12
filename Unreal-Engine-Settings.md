@@ -46,7 +46,9 @@ Was able to run a VR session using a Meta Quest 3 tethered to a high-end PC (via
 - Other changes (tbd from vr-test)...
 
 ## Crashing on Launch of Project in UE?
-If the project crashes on loading in UE (often with a message like "Assertion failed: UniformBufferStruct [File:D:\build++UE5\Sync\Engine\Source\Runtime\Engine\Classes\Materials\MaterialParameterCollection.h] [Line: 172]"), try the following:
+If the project crashes on loading in UE (often with a message like "Assertion failed: UniformBufferStruct [File:D:\build++UE5\Sync\Engine\Source\Runtime\Engine\Classes\Materials\MaterialParameterCollection.h] [Line: 172]"), it may be that some intermediate, saved, or cached files (shaders, blueprints, meshes) were compiled in an EARLIER build and are causing problems with the latest project.  Unreal tries not to rebuild files it doesn't need to, but this can cause problems sometimes.  Deleting these is okay because it simply rebuilds them when needed.
+
+So try the following...
 - Close UE
 - Open the project folder and delete these folders:
   - Saved
@@ -54,6 +56,7 @@ If the project crashes on loading in UE (often with a message like "Assertion fa
   - DerivedDataCache
 - Then look in the Engine folder inside where UE5.4 (or whatever is latest install) is stored (on my system it's "C:\Program Files\Epic Games\UE_5.4\Engine")
   - and delete the "DerivedDataCache" folder there (if there isn't one, don't worry).
+- THEN look in the AppData folder for yet ANOTHER DerivedDataCache folder.  On my system this was inside C:\Users\User\AppData\Local\UnrealEngine\Common\DerivedDataCache.  Delete this entire DerivedDataCache folder.
 
 Now try re-opening the TimeWalkManhattan.uproject again.  Will take longer to load, but should not crash.
 - But if it DOES crash on opening, try deleting those 3 files AGAIN and opening AGAIN and it should work. Go figure...
