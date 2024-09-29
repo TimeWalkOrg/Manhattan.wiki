@@ -1,3 +1,6 @@
+
+![1776 evening_small](https://github.com/user-attachments/assets/08e53734-803a-4dba-b44f-c3775bbd46d2)
+
 # Overview
 * [TimeWalk.org](https://www.timewalk.org/) is building an historically-accurate recreation of New York City, starting with Manhattan ...as of 1609, 1660, 1776, 2023, and other periods
   * The goal is to be able to virtually "walk around" Manhattan and experience time travel
