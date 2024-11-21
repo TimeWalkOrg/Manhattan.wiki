@@ -7,6 +7,7 @@
 * 1609: **fly up to Collect Pond area**, walk through Lenape settlement (fireplace sounds, deer grazing across creek)
 * 1664: **fly to harbor, land on pier** (British ships approaching from south, harbor sounds, seagulls, chickens)
 * 1664: **fly by Fort Amsterdam**, visit windmill, past Bowling Green up Broadway to the Wall (market sounds at Bowling Green, birds in fields, country sounds)
+* 1776: **visit Bowling Green**, Wall Street, St. Paul's Chapel, Alexander Hamilton
 
 
 ***
@@ -53,4 +54,4 @@ Walk around the harbor in 1660 (visit Peter Stuyvesant standing by the shore wat
 * We haven't optimized the project for loading or performance (or size) yet.  Was planning to do that when we've completed the 1660 level (gardens, etc.)
 * Haven't done a build for any VR headset lately.  Did have earlier version of 1660 level running on my Meta Quest 3 (at low frame rate)
 * Can't build an exe currently.  Fixing that in the next week.  Just run in the editor to check things out.  You can keep up with our bug fixes by pulling the latest copy of "main"
-* 1776 level is still in progress.  It has 2500 procedurally-generated buildings, so running slower.  Will be making static meshes of these soon.
+* 1776 level is still in progress.  It has 2500 procedurally-generated buildings.  Working on accuracy, combat FX.
