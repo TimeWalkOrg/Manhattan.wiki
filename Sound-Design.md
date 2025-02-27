@@ -14,10 +14,10 @@ Implementation
       - Change on keypress with each season using audio concurrency 
       - ~10 minute long season ambiences which play through the whole level with different animals based on weather 
       - References DayNightCycle_BP for specific season triggers
-   - **Time-Based Audio triggers
+   - **Time-Based Audio Triggers**
       -Blueprints which allow you to input a time and day for an audio trigger
       -References specific historical events 
-   - **Forest sounds** 
+   - **Forest Sounds** 
       - Audio Cues with custom attenuation
       - Rivers and Coast use Spline Audio follower BP. This BP creates a sphere attenuation which follows the player along a spline, which is 
         great for unusual attenuations. It only activates within a certain range, so as to not use event tick outside of the range of the 
