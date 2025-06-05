@@ -129,5 +129,5 @@ small_fire_Cue(2)
 - Soldiers marching in Fort, gun practice
 - Marketplace
 
-1776
+1776 ([link to audio plan](https://docs.google.com/spreadsheets/d/1N5bSTg2_1eKYw-0-snwHvQLjs-mHqsKjPXLAZD4mUY4/edit?usp=sharing))
 - Harbor (ships, dockworkers)
