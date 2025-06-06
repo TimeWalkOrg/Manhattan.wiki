@@ -22,7 +22,7 @@ Implementation
       - Rivers and Coast use Spline Audio follower BP. This BP creates a sphere attenuation which follows the player along a spline, which is 
         great for unusual attenuations. It has a feature specifically for rivers, where you can change the pitch and volume steadily along the. spline, to get the effect that you are upstream or downstream of the river. 
    - **Soundscapes** 
-      -A plug-in that allows you to input an array of sounds, and have them randomly spawn within a certain area. The attnuations, pitch, volume, and location all have randomized control, giving unlimited variability to the sounds you might hear when playing the game for extended periods. 
+      - A plug-in that allows you to input an array of sounds, and have them randomly spawn within a certain area. The attnuations, pitch, volume, and location all have randomized control, giving unlimited variability to the sounds you might hear when playing the game for extended periods. 
 
 Itemized audio asset list:
 
