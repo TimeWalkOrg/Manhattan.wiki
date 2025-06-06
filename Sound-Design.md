@@ -2,6 +2,7 @@ Design Philosophy:
 
 Synthesis and Sampling
    - Sampled from post-production audio databases like BBC Media and SoundSnap
+   - ElevenLabs AI voice generation 
    - Mixed and Edited in Ableton Live
    - Exported in WAV format
 
@@ -15,14 +16,13 @@ Implementation
       - ~10 minute long season ambiences which play through the whole level with different animals based on weather 
       - References DayNightCycle_BP for specific season triggers
    - **Time-Based Audio Triggers**
-      - Blueprints which allow you to input a time and day for an audio trigger
-      - References specific historical events 
-   - **Forest Sounds** 
-      - Audio Cues with custom attenuation
+      - Blueprints which allow you to input a time and day for an audio trigger, or a range of time
+      - References DayNightCycle_BP 
+   - **Spline Audio** 
       - Rivers and Coast use Spline Audio follower BP. This BP creates a sphere attenuation which follows the player along a spline, which is 
-        great for unusual attenuations. It only activates within a certain range, so as to not use event tick outside of the range of the 
-        spline. It has a feature specifically for rivers, where you can change the pitch and volume steadily along the spline, to get the 
-        affect that you are upstream or downstream of the river. 
+        great for unusual attenuations. It has a feature specifically for rivers, where you can change the pitch and volume steadily along the. spline, to get the effect that you are upstream or downstream of the river. 
+   - **Soundscapes** 
+      -A plug-in that allows you to input an array of sounds, and have them randomly spawn within a certain area. The attnuations, pitch, volume, and location all have randomized control, giving unlimited variability to the sounds you might hear when playing the game for extended periods. 
 
 Itemized audio asset list:
 
