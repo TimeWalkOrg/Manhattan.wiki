@@ -8,16 +8,11 @@ Synthesis and Sampling
 
 Implementation
    - **Footsteps**
-      - Samples triggered using Meta-sounds, with randomized pitch, start time, and samples.
-      - Each footstep triggers a Physical Material check in the ground beneath the player. The samples change according to the material the 
-        player is on 
+      - Samples triggered using Meta-sounds, with randomized pitch, start time, and samples. Each footstep triggers a Physical Material check in the ground beneath the player. The meta-sounds change according to the material the player is on.
    - **Seasonal Sounds**
-      - Change on keypress with each season using audio concurrency 
-      - ~10 minute long season ambiences which play through the whole level with different animals based on weather 
-      - References DayNightCycle_BP for specific season triggers
+      - Change on keypress with each season using audio concurrency. 10 minute long season ambiences which play through the whole level with different animals, bugs, and weather based on season. References DayNightCycle_BP for specific season triggers.
    - **Time-Based Audio Triggers**
-      - Blueprints which allow you to input a time and day for an audio trigger, or a range of time
-      - References DayNightCycle_BP 
+      - Blueprints which allow you to input a time and day for an audio trigger, or a range of time. References DayNightCycle_BP 
    - **Spline Audio** 
       - Rivers and Coast use Spline Audio follower BP. This BP creates a sphere attenuation which follows the player along a spline, which is 
         great for unusual attenuations. It has a feature specifically for rivers, where you can change the pitch and volume steadily along the. spline, to get the effect that you are upstream or downstream of the river. 
