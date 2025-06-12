@@ -9,7 +9,7 @@ Synthesis and Sampling
 Implementation
    - **Footsteps**
       - Samples triggered using Meta-sounds, with randomized pitch, start time, and samples. Each footstep triggers a Physical Material check in the ground beneath the player. The meta-sounds change according to the material the player is on.
-      -Blueprints/Sound Sources referenced: 
+      - Blueprints/Sound Sources referenced: 
 
 Footstep Metasounds - has a stored array of footstep one shots which it randomly mixes and pitches. Each material has its own metasound
 
