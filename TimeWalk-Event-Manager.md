@@ -2,7 +2,7 @@
 
 ## User Stories / Scenarios
 
-- **Battle of Long Island (August 29, 1776)**
+- **Battle of Long Island ([August 29, 1776](https://github.com/TimeWalkOrg/Manhattan/wiki/1776-%E2%80%90-The-Battle-of-Long-Island))**
   - 4:00pm-8:30pm: cannon explosions heard, smoke and flames on Brooklyn Heights
   - 10:45pm-6:00am: fog covers the East River
   - 12:12pm-10:45pm: 6 British ships anchor in East River, retreat with fog 
