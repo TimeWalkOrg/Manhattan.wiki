@@ -4,7 +4,7 @@
 # Overview
 * [TimeWalk.org](https://www.timewalk.org/) is building an **historically-accurate** recreation of New York City, starting with Manhattan ...as of **1609**, **1660**, **1776**, 2023, and other periods
   * The goal is to be able to virtually "walk around" Manhattan and experience time travel
-* The project is built in Unreal Engine 5.3+ and will run on Windows and Mac desktop computers, and streamed via a web browser
+* The project is built in Unreal Engine 5 and will run on Windows and Mac desktop computers, and streamed via a web browser
   * Eventually it will be available on iOS, Android, VR, and AR devices
   * Someday soon, with AR (e.g. a future 3rd generation Apple Vision Pro), users could walk around outside in Manhattan and see a virtual "overlay" of that same scene as it was in 1609, or 1660, or 1776, or whenever
 * We will start by reconstructing the buildings and landscapes of the city using historical maps and other documents to accurately place the buildings, hills, rivers, roads, and piers.  Next, we will add animated animals (birds, horses, livestock).  Then sound effects. 
