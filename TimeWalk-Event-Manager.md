@@ -2,12 +2,14 @@
 
 ## User Stories / Scenarios
 
-- **Ships in the Harbor**
-  - Ships appear at 6:00 AM, begin moving at 7:00 AM, and disappear at sunset.
+- **Battle of Long Island (August 29, 1776)**
+  - 4:00pm-8:30pm: cannon explosions heard, smoke and flames on Brooklyn Heights
+  - 10:45pm-6:00am: fog covers the East River
+  - 12:12pm-10:45pm: 6 British ships anchor in East River, retreat with fog 
 - **Crickets Chirping**
-  - Crickets begin chirping at sunset and stop at sunrise. Times shift automatically with season/date.
+  - Crickets begin chirping at sunset and stop at sunrise.
 - **The Great Fire of 1776**
-  - Fires ignite and rage through Manhattan on the night of Sept 28, 1776, starting at 9:10 PM, progressing through specific areas over time.
+  - Fires ignite and rage through Manhattan on [the night of September 21, 1776](https://github.com/TimeWalkOrg/Manhattan/wiki/1776-%E2%80%90-The-Great-Fire), starting at 9:10 PM, progressing through specific areas over time.
 
 ---
 
