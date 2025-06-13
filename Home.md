@@ -31,7 +31,7 @@ This framework would include:
 
 # Manhattan - Time Periods Depicted
 By starting with well-documented time periods -- for which detailed maps (like the Castello Plan of 1660) are available -- we can eventually interpolate between maps to generate ANY time and place.  To start, we will recreate these key moments in New York history: 
-1. **1609 Manahatta** - 9:30am, September 12, 1609 ("[Lenapehoking](https://github.com/TimeWalkOrg/Manhattan/wiki/1609-Lenapehoking)") as it was when Henry Hudson first sailed up the Hudson River.
+1. **1609 Mannahatta** - 9:30am, September 12, 1609 ("[Lenapehoking](https://github.com/TimeWalkOrg/Manhattan/wiki/1609-Lenapehoking)") as it was when Henry Hudson first sailed up the Hudson River.
 2. **1664 New Amsterdam** - 7:30am, September 4, 1664 (the morning 4 British frigates surrounded Manhattan): Per the Castello Plan of 1660, Dutch colonists had built ~350 houses, taverns, as well as a fort and windmill on the tip of Manhattan.  [Population ~2,500](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing).
 3. **1776 New York** - 9:30pm, August 29, 1776 (the night Washington's 18000 soldiers escaped from Brooklyn Heights by boat): [Population ~22,000](https://docs.google.com/spreadsheets/d/1PM7ufbPzkeRpzYBXiPCvMYg0JrDfLKaz4vDX6eU6wCg/edit?usp=sharing).  Note that 2026 will be the 250th anniversary of the American Revolution.  Goal is to complete our 1776 version well before then!
 4. **12000 BC New York Area**: a recreation of the year the Laurentide ice sheet had finally retreated for the last time to the north of Manhattan, exposing the island to the sun for the first time in a long time
@@ -45,7 +45,7 @@ By starting with well-documented time periods -- for which detailed maps (like t
 
 # New York Map References
 * [The Iconography of New York City](https://archive.org/details/iconographyofman01stok/page/n13/mode/2up?view=theater)
-* [Eric Sanderson's 2009 TED talk on the Manahatta Project](https://www.ted.com/talks/eric_sanderson_new_york_before_the_city)
+* [Eric Sanderson's 2009 TED talk on the Mannahatta Project](https://www.ted.com/talks/eric_sanderson_new_york_before_the_city)
 * [New Amsterdam - Wikipedia](https://en.wikipedia.org/wiki/New_Amsterdam)
 * [Geography of New York City](https://en.wikipedia.org/wiki/Geography_of_New_York_City)
 * [1811 Grid Plan - shows before and after terrain](https://thegreatestgrid.mcny.org/greatest-grid/before-the-grid)
