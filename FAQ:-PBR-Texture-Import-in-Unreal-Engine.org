@@ -4,10 +4,15 @@ This guide covers essential settings for Albedo, Normal, Roughness, Metalness, a
 
 * 1. Understanding PBR Texture Maps
 *** PBR textures define how light interacts with surfaces:
+
 Albedo (Base Color): The surface's diffuse color.
+
 Normal Map: Fakes surface detail by providing angle information.
+
 Roughness Map: Controls surface smoothness (0 = smooth, 1 = rough).
+
 Metalness Map: Differentiates metallic (1) from non-metallic (0) surfaces.
+
 Ambient Occlusion (AO) Map: Simulates soft shadows in crevices.
 
 * 2. General Import Guidelines
