@@ -69,7 +69,7 @@ Compression Settings: Grayscale.
 
 Texture Group: World.
 
-4. Varying Texture Resolutions
+*** 4. Varying Texture Resolutions
 Optimize performance by matching resolution to object size and importance:
 
 Small Objects (flowers, pebbles, UI icons): 256x256px, 512x512px. (Less screen space, less detail needed).
