@@ -1,5 +1,7 @@
 * PBR Texture Import in Unreal Engine (Concise Guide)
+
 Correctly importing Physically Based Rendering (PBR) textures into Unreal Engine (UE) is key for realistic materials. 
+
 This guide covers essential settings for Albedo, Normal, Roughness, Metalness, and Ambient Occlusion maps, texture resolution strategies, and how UE handles compression.
 
 * 1. Understanding PBR Texture Maps
@@ -16,16 +18,25 @@ Metalness Map: Differentiates metallic (1) from non-metallic (0) surfaces.
 Ambient Occlusion (AO) Map: Simulates soft shadows in crevices.
 
 * 2. General Import Guidelines
-File Formats:
+*** File Formats:
+
 PNG (.png) and TGA (.tga): Preferred lossless formats, support alpha channels. Use these for all PBR maps, especially if transparency is needed.
-JPG (.jpg): NOT recommended. It's lossy, introduces artifacts, and does not support alpha channels. Importing a JPG with intended alpha will lose that information.
-Naming: Use consistent conventions (e.g., T_AssetName_MapType_Resolution.png).
-Color Space:
+
+JPG (.jpg): NOT recommended. It's lossy, introduces artifacts, and does not support alpha channels. 
+Importing a JPG with intended alpha will lose that information.
+
+*** Naming: 
+
+Use consistent conventions (e.g., T_AssetName_MapType_Resolution.png).
+
+*** Color Space:
 sRGB: For color maps (Albedo/Base Color).
 Linear: For data maps (Normal, Roughness, Metalness, AO) – uncheck sRGB.
 
 * 3. Specific Map Import Settings in Unreal Engine
+
 When importing, open the texture's properties in the Content Browser and adjust these settings:
+
 3.1. Albedo (Base Color) Map
 sRGB: CHECKED
 Compression Settings: Default (DXT1/5) or BC7. (Ensure source supports alpha if needed).
