@@ -72,11 +72,11 @@ Texture Group: World.
 *** 4. Varying Texture Resolutions
 Optimize performance by matching resolution to object size and importance:
 
-Small Objects (flowers, pebbles, UI icons): 256x256px, 512x512px. (Less screen space, less detail needed).
+*** Small Objects (flowers, pebbles, UI icons): 256x256px, 512x512px. (Less screen space, less detail needed).
 
-Medium Objects (furniture, props): 1024x1024px. (Balanced detail).
+*** Medium Objects (furniture, props): 1024x1024px. (Balanced detail).
 
-Large Objects / Hero Assets (buildings, ground, characters): 2048x2048px, 4096x4096px. (Significant screen space, high detail needed).
+*** Large Objects / Hero Assets (buildings, ground, characters): 2048x2048px, 4096x4096px. (Significant screen space, high detail needed).
 
 5. 8-bit Conversion and Compression in Unreal Engine
 8-bit Conversion: Perform this in your external image editor (e.g., Photoshop) before importing. Most PBR maps are 8-bit per channel. UE expects this.
