@@ -83,6 +83,3 @@ Large Objects / Hero Assets (buildings, ground, characters): 2048x2048px, 4096x4
 
 JPG Compression in UE: UE does not convert your textures to JPG. It uses its own internal, GPU-optimized compression algorithms (e.g., DXT, BC7, Grayscale) based on your selected "Compression Settings."
 
-*** ** Again, never use JPG as a source for textures that require alpha channels, as JPG strips this information.
-
-By following these guidelines, your PBR materials in Unreal Engine will look realistic and perform efficiently. Always use lossless source formats and leverage UE's internal compression.
