@@ -2,12 +2,15 @@
 ![1776 evening_small](https://github.com/user-attachments/assets/08e53734-803a-4dba-b44f-c3775bbd46d2)
 
 # Overview
-* [TimeWalk.org](https://www.timewalk.org/) is building an **historically-accurate** recreation of New York City, starting with Manhattan ...as of **1609**, **1660**, **1776**, 2023, and other periods
+* [TimeWalk.org](https://www.timewalk.org/) is building an **historically-accurate** recreation of New York City, starting with Manhattan as of **1609**, **1660**, **1776**, 12000 BC and other periods
   * The goal is to be able to virtually "walk around" Manhattan and experience time travel
 * The project is built in Unreal Engine 5 and will run on Windows and Mac desktop computers, and streamed via a web browser
   * Eventually it will be available on iOS, Android, VR, and AR devices
-  * Someday soon, with AR (e.g. a future 3rd generation Apple Vision Pro), users could walk around outside in Manhattan and see a virtual "overlay" of that same scene as it was in 1609, or 1660, or 1776, or whenever
-* We will start by reconstructing the buildings and landscapes of the city using historical maps and other documents to accurately place the buildings, hills, rivers, roads, and piers.  Next, we will add animated animals (birds, horses, livestock).  Then sound effects. 
+  * Someday soon, with AR (e.g. a future 3rd generation Apple Vision Pro), users could walk around outside in Manhattan and see a virtual "overlay" of that same scene as it was in 1609, or 1660, or 1776
+* AI tools (e.g. WorldLabs, Google Nano Banana + Genie 3) will soon be part of the project:
+  * Enable AI-powered NPCs to interact with the user ("talk to Alexander Hamilton")
+  * Enable WorldLabs to generate RTS-based navigation of that scene (use UE to generate fewer, high-res scenes then sent to an AI.
+* We are starting by reconstructing the buildings and landscapes of the city using historical maps and other documents to accurately place the buildings, hills, rivers, roads, and piers.  Next, we will add animated animals (birds, horses, livestock).  Then sound effects. 
  Then vehicles.  Then (eventually) actual people in historically-accurate clothing.
 * We want this project to be as realistic as possible, using Unreal Engine 5.x on the latest high-end PCs & video cards (e.g. Nvidia 4090).  Over the next 3-5 years, high-end rendering will be available in smartphones and VR devices.  Where it is not, we can rely on hosted cloud services (e.g. Nvidia Now) to render remotely in real-time.  In earlier projects (e.g. [Mill Valley CA](https://github.com/TimeWalkOrg/mill-valley)), we relied on Unity3D and SketchUp.  The quality of graphics was not sufficient to inspire historians and other users.
    * Where detailed references are not available (e.g. we have great maps of 1660 Manhattan, but don't know the exact materials or colors of the buildings), we will provide our "best-guess" as a placeholder
