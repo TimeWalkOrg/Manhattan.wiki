@@ -13,26 +13,39 @@
   - 1609 (Mannahatta, first European contact)  
   - 1664 (New Amsterdam at British takeover)  
   - 1776 (American Revolution, Washington’s retreat)  
-  - 1882 (Gilded Age New York)  
+  - 1882 (Gilded Age New York)
+
+- **Geospatial accuracy**:  
+  - TimeWalk uses ArcGIS shapefiles and map layers (see the [ArcGIS repo](https://github.com/TimeWalkOrg/ArcGIS)) to align historic maps with modern geospatial data.  These files provide precise coordinates for terrain, coastlines, rivers, and roads.  
+  - Historic maps (e.g., the 1660 Castello Plan) are overlaid and aligned in ArcGIS before being imported into Unreal Engine, ensuring buildings and landscapes are placed as accurately as the sources allow.
+  - TimeWalk then uses CityEngine to 
+
+- **Procedural city modeling**:  
+  - TimeWalk uses [Esri CityEngine](https://www.esri.com/en-us/arcgis/products/esri-cityengine/overview) to convert ArcGIS shapefiles and map layers into 3D cityscapes.  
+  - CityEngine allows rules-based generation of buildings, streets, and parcels, ensuring that historic maps (e.g., the 1660 Castello Plan) can be transformed into structured 3D assets.  
+  - These generated assets are then imported into Unreal Engine, where they are refined with accurate materials, lighting, and animation.  
+  - This workflow bridges archival cartography, GIS precision, and cinematic-quality rendering.  
 
 - **Platforms**:  
-  - Unreal Engine 5 on Windows and Mac  
+  - Unreal Engine 5.5+
+  - ArcGIS
+  - ESRI CityEngine  
   - Browser streaming (cloud rendering when needed)  
   - Planned: iOS, Android, VR, AR  
 
 - **AI integration**:  
   - AI-driven NPCs (“talk to Alexander Hamilton”)  
-  - AI navigation for scene generation and interaction  
+  - AI navigation for scene generation and interaction (UE to render historically-accurate hi-res source images)  
 
 - **Development process**:  
   - Historical maps and documents guide building, terrain, and road placement  
   - Placeholders used where sources are incomplete, later refined  
-  - Progressive build-out: landscapes → animals → sound → vehicles → people  
+  - Progressive build-out: landscapes → buildings → sound → animals → vehicles → people  
 
 - **Technology goals**:  
   - High fidelity on RTX 4090-class hardware now  
   - Anticipated smartphone/VR parity in 3–5 years  
-  - Cloud rendering fallback via services like Nvidia Now  
+  - Cloud rendering fallback via services like Nvidia Now for browser-based access 
 
 - **Community model**:  
   - Open-source and evolving like Wikipedia  
