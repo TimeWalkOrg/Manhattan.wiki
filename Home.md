@@ -16,19 +16,16 @@
   - 1882 (Gilded Age New York)
 
 - **Geospatial accuracy**:  
-  - TimeWalk uses ArcGIS shapefiles and map layers (see the [ArcGIS repo](https://github.com/TimeWalkOrg/ArcGIS)) to align historic maps with modern geospatial data.  These files provide precise coordinates for terrain, coastlines, rivers, and roads.  
+  - TimeWalk uses open-source QGIS shapefiles and map layers (see the [QGIS repo](https://github.com/TimeWalkOrg/QGIS)) to align historic maps with modern geospatial data.  These files provide precise coordinates for terrain, coastlines, rivers, and roads.  
   - Historic maps (e.g., the 1660 Castello Plan) are overlaid and aligned in ArcGIS before being imported into Unreal Engine, ensuring buildings and landscapes are placed as accurately as the sources allow.
-  - TimeWalk then uses CityEngine to 
-
-- **Procedural city modeling**:  
-  - TimeWalk uses [Esri CityEngine](https://www.esri.com/en-us/arcgis/products/esri-cityengine/overview) to convert ArcGIS shapefiles and map layers into 3D cityscapes.  
+  - TimeWalk then uses [Esri CityEngine](https://www.esri.com/en-us/arcgis/products/esri-cityengine/overview) to convert QGIS shapefiles and map layers into 3D cityscapes.  
   - CityEngine allows rules-based generation of buildings, streets, and parcels, ensuring that historic maps (e.g., the 1660 Castello Plan) can be transformed into structured 3D assets.  
   - These generated assets are then imported into Unreal Engine, where they are refined with accurate materials, lighting, and animation.  
   - This workflow bridges archival cartography, GIS precision, and cinematic-quality rendering.  
 
 - **Platforms**:  
   - Unreal Engine 5.5+
-  - ArcGIS
+  - QGIS
   - ESRI CityEngine  
   - Browser streaming (cloud rendering when needed)  
   - Planned: iOS, Android, VR, AR  
