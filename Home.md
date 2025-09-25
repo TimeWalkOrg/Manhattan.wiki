@@ -13,7 +13,7 @@
   - 1609 (Mannahatta, first European contact)  
   - 1664 (New Amsterdam at British takeover)  
   - 1776 (American Revolution, Washington’s retreat)  
-  - 1882 (Gilded Age New York)
+  - 1882 (Gilded Age - design phase)
 
 - **Geospatial accuracy**:  
   - TimeWalk uses open-source QGIS shapefiles and map layers (see the [QGIS repo](https://github.com/TimeWalkOrg/QGIS)) to align historic maps with modern geospatial data.  These files provide precise coordinates for terrain, coastlines, rivers, and roads.  
