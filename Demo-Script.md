@@ -9,6 +9,40 @@
 * 1664: **fly by Fort Amsterdam**, visit windmill, past Bowling Green up Broadway to the Wall (market sounds at Bowling Green, birds in fields, country sounds)
 * 1776: **visit Bowling Green**, Wall Street, St. Paul's Chapel, Alexander Hamilton
 
+## Demo Script
+
+My Background
+* NYU Virtual production, tech entrepreneur and developer
+* Interest in history and enabling "time travel"
+* Want to make history interactive and "real".  Enable immersive experiences, documentaries, etc.
+
+Unreal Engine
+* Explain Unreal Engine: works on PC, VR, Mac, iOS, etc.
+* Run app: Main Menu shows time periods
+* 1664: fly in over British frigates
+* Map overlay
+* Night-time: N
+* K: to comment on buildings
+* F: land on street, walk into tavern
+* Fly up to Wall
+* Seasons: [ and ] to change month
+* 1776: procedural buildings
+* Building interiors
+* 1609: Hudson's Half Moon, Lenapehoking by Collect Pond
+* 12K BC
+* Next: 1882
+
+QGIS: Historical Accuracy
+* 1664: maps and buildings
+* 1776: buildings, farms, streets, reference images
+* Exports to Unreal
+
+PureRef
+* Reference images for materials, etc.
+
+AI
+* Need good data to enable accurate AI storytelling
+
 
 ***
 
